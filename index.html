@@ -1,0 +1,2021 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Coshary · Comida árabe palestina en Barcelona</title>
+<meta name="description" content="Coshary — comida árabe palestina, halal, en el corazón de Poble-sec, Barcelona. Hummus, falafel, warak enab y combinados caseros. Reserva tu mesa." />
+<link rel="canonical" href="https://coshary.com/" />
+<meta name="theme-color" content="#141414" />
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="logo/coshary-favicon.png" />
+<link rel="apple-touch-icon" href="logo/coshary-profile-dark.png" />
+<!-- Open Graph (WhatsApp, Facebook, LinkedIn) -->
+<meta property="og:type" content="restaurant" />
+<meta property="og:site_name" content="Coshary" />
+<meta property="og:title" content="Coshary · Comida árabe palestina en Barcelona" />
+<meta property="og:description" content="Cocina árabe palestina y halal, casera y recién hecha, en Poble-sec. Reserva tu mesa." />
+<meta property="og:url" content="https://coshary.com/" />
+<meta property="og:image" content="https://coshary.com/logo/coshary-og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:locale" content="es_ES" />
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Coshary · Comida árabe palestina en Barcelona" />
+<meta name="twitter:description" content="Cocina árabe palestina y halal, casera y recién hecha, en Poble-sec. Reserva tu mesa." />
+<meta name="twitter:image" content="https://coshary.com/logo/coshary-og.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<!-- Datos estructurados para Google (ficha de restaurante) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Coshary",
+  "description": "Comida árabe palestina, halal, casera y recién hecha, en Poble-sec, Barcelona.",
+  "image": "https://coshary.com/logo/coshary-og.png",
+  "url": "https://coshary.com/",
+  "telephone": "+34691734097",
+  "servesCuisine": ["Árabe", "Palestina", "Halal", "Mediterránea"],
+  "priceRange": "€€",
+  "acceptsReservations": "True",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plaça del Sortidor 16",
+    "addressLocality": "Barcelona",
+    "postalCode": "08004",
+    "addressRegion": "Barcelona",
+    "addressCountry": "ES"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "12:00",
+    "closes": "23:00"
+  }]
+}
+</script>
+<style>
+  /* ── Coshary · lujo editorial árabe palestino (inspirado en Grupo Isabella's / Harry's) ──
+     Paleta: crema + rojo vino + acento coral. Serif de alto contraste a gran escala.
+     Layout: hero fotográfico a pantalla · secciones alternas foto/texto. */
+  :root {
+    --cream:    #ffffff;
+    --cream-2:  #f6f4f1;
+    --oxblood:  #141414;   /* ahora: negro para titulares */
+    --oxblood-2:#141414;
+    --coral:    #1a1a1a;
+    --coral-dk: #000000;
+    --ink:      #000000;   /* texto negro */
+    --ink-dim:  #555555;
+    --line:     rgba(60,38,30,0.16);
+    --line-cream: rgba(244,236,224,0.25);
+    --display: 'Fraunces', Georgia, 'Times New Roman', serif;
+    --body: 'Mulish', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --maxw: 1180px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  html, body { margin: 0; }
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { animation: none !important; transition: none !important; }
+  }
+  a { color: inherit; }
+  img { max-width: 100%; display: block; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.04; margin: 0; text-wrap: balance; }
+  .wrap { width: 100%; max-width: var(--maxw); margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px); }
+  .eyebrow { font-family: var(--body); font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; font-weight: 700; }
+
+  /* ── Botones ── */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+    font-family: var(--body); font-size: 0.98rem; font-weight: 600; letter-spacing: 0.01em;
+    padding: 13px 28px; border-radius: 999px; border: 1.5px solid transparent;
+    cursor: pointer; text-decoration: none; transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.12s;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn:focus-visible { outline: 2px solid var(--coral); outline-offset: 3px; }
+  .btn-coral { background: var(--coral); color: #fff; }
+  .btn-coral:hover { background: var(--coral-dk); }
+  .btn-outline { background: transparent; color: var(--ink); border-color: var(--line); }
+  .btn-outline:hover { border-color: var(--ink); }
+  .btn-outline-cream { background: transparent; color: var(--cream); border-color: var(--line-cream); }
+  .btn-outline-cream:hover { border-color: var(--cream); }
+  .link-underline { font-weight: 700; text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 2px; }
+  .link-underline:hover { color: var(--coral); }
+
+  /* ── Barra de navegación ── */
+  .site-nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 60;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 18px clamp(20px, 5vw, 56px);
+    transition: background 0.3s, box-shadow 0.3s, padding 0.3s, transform 0.45s cubic-bezier(0.16,1,0.3,1);
+  }
+  .site-nav .brand { font-family: var(--display); font-weight: 600; font-size: 1.5rem; letter-spacing: 0.06em; color: var(--cream); line-height: 1; }
+  .site-nav .brand small { display: block; font-family: var(--body); font-size: 0.5rem; letter-spacing: 0.3em; font-weight: 700; margin-top: 3px; opacity: 0.85; }
+  .site-nav .brand { display: inline-flex; align-items: center; }
+  .site-nav .brand-logo { height: 40px; width: auto; display: block; }
+  .site-nav .brand-logo-dark { display: none; }
+  .site-nav.scrolled .brand-logo-light { display: none; }
+  .site-nav.scrolled .brand-logo-dark { display: block; }
+  @media (max-width: 560px) { .site-nav .brand-logo { height: 33px; } }
+  .site-nav.scrolled { background: var(--cream); box-shadow: 0 1px 0 var(--line); padding-top: 12px; padding-bottom: 12px; }
+  .site-nav.scrolled .brand { color: var(--oxblood); }
+  .nav-right { display: flex; align-items: center; gap: 12px; }
+  .nav-right .btn-ghost-nav {
+    display: inline-flex; align-items: center; padding: 10px 22px; border-radius: 999px;
+    border: 1.5px solid var(--line-cream); color: var(--cream); background: rgba(0,0,0,0.12);
+    text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: all 0.2s;
+  }
+  .site-nav.scrolled .btn-ghost-nav { color: var(--ink); border-color: var(--line); background: transparent; }
+  .nav-right .btn-ghost-nav:hover { border-color: currentColor; }
+  .nav-reserve { padding: 10px 24px; font-size: 0.92rem; }
+  .burger { width: 44px; height: 40px; border: 0; background: transparent; cursor: pointer; display: grid; place-items: center; gap: 5px; padding: 0; }
+  .burger span { display: block; width: 24px; height: 2px; background: var(--cream); transition: background 0.3s; }
+  .site-nav.scrolled .burger span { background: var(--oxblood); }
+  @media (max-width: 680px) { .nav-right .btn-ghost-nav { display: none; } }
+
+  /* ── Menú desplegable ── */
+  .menu-overlay {
+    position: fixed; inset: 0; z-index: 70; background: var(--oxblood);
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px;
+    transform: translateY(-100%); transition: transform 0.4s cubic-bezier(0.16,1,0.3,1); visibility: hidden;
+  }
+  .menu-overlay.open { transform: none; visibility: visible; }
+  .menu-overlay a { font-family: var(--display); font-size: clamp(1.8rem, 6vw, 3rem); color: var(--cream); text-decoration: none; padding: 8px 0; transition: color 0.2s; }
+  .menu-overlay a:hover { color: var(--coral); }
+  .menu-overlay .close { position: absolute; top: 24px; right: clamp(20px,5vw,56px); background: none; border: 0; color: var(--cream); font-size: 2.4rem; cursor: pointer; line-height: 1; }
+
+  /* ── Hero ── */
+  .hero {
+    position: relative; min-height: 90vh; display: flex; align-items: flex-end;
+    padding: 0 0 clamp(44px, 7vw, 80px);
+    color: var(--cream); overflow: hidden;
+  }
+  .hero-bg {
+    position: absolute; inset: 0; z-index: 0;
+    /* Marcador de FOTO: sustituir por una foto real del local.
+       background: url('img/hero.jpg') center/cover; */
+    background:
+      radial-gradient(90% 70% at 70% 20%, rgba(222,97,68,0.45), transparent 60%),
+      radial-gradient(120% 90% at 20% 90%, rgba(110,43,36,0.9), transparent 70%),
+      linear-gradient(160deg, #2a1712, #3d1f17 45%, #1c0f0b);
+  }
+  .hero-bg::after { /* viñeta + grano sutil para dar atmósfera */
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(130% 120% at 50% 30%, transparent 40%, rgba(16,8,5,0.72)),
+      repeating-linear-gradient(45deg, rgba(255,255,255,0.015) 0 2px, transparent 2px 4px);
+  }
+  .hero .wrap { position: relative; z-index: 1; }
+  .hero .brand-big { font-family: var(--display); font-weight: 600; font-size: clamp(3.4rem, 11vw, 7rem); letter-spacing: 0.04em; line-height: 0.92; }
+  .hero .brand-sub { font-family: var(--body); font-size: 0.78rem; letter-spacing: 0.34em; text-transform: uppercase; font-weight: 700; margin-top: 10px; opacity: 0.92; }
+  .hero .tagline { font-family: var(--display); font-weight: 400; font-size: clamp(1.4rem, 3.4vw, 2.1rem); margin-top: clamp(28px, 5vw, 46px); max-width: 24ch; }
+  .scroll-cue { position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); z-index: 1; color: var(--cream); font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; opacity: 0.7; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+  .scroll-cue .arrow { width: 1px; height: 32px; background: linear-gradient(var(--cream), transparent); animation: cue 1.8s ease-in-out infinite; }
+  @keyframes cue { 0%,100% { opacity: 0.3; transform: scaleY(0.7); } 50% { opacity: 1; transform: scaleY(1); } }
+
+  /* ── Banda promo (rojo vino) ── */
+  .band { background: var(--oxblood); color: var(--cream); }
+  .breadcrumb { background: var(--cream); padding: 16px 0; font-size: 0.82rem; color: var(--ink-dim); }
+  .breadcrumb .wrap { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .breadcrumb .sep { color: var(--coral); }
+  .breadcrumb b { color: var(--ink); font-weight: 700; }
+  .promo { padding: clamp(60px, 9vw, 110px) 0; }
+  .promo h2 { font-size: clamp(2.8rem, 9vw, 6rem); font-weight: 500; letter-spacing: -0.01em; }
+  .promo p { max-width: 60ch; margin: 26px 0 0; font-size: 1.08rem; color: rgba(244,236,224,0.88); }
+  .promo .cta-row { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 14px; }
+
+  /* ── Bloque bienvenida (foto + texto + info) ── */
+  section.block { padding: clamp(60px, 9vw, 110px) 0; }
+  .welcome .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 6vw, 72px); align-items: center; }
+  @media (max-width: 880px) { .welcome .wrap { grid-template-columns: 1fr; } }
+  .photo {
+    aspect-ratio: 4/5; border-radius: 4px; position: relative; overflow: hidden;
+    background: linear-gradient(150deg, #7a3a2d, #4a221a);
+    display: grid; place-items: center;
+  }
+  .photo.wide { aspect-ratio: 3/2; }
+  .photo .ph-note { position: absolute; bottom: 12px; left: 12px; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(244,236,224,0.7); background: rgba(28,15,11,0.45); padding: 5px 10px; border-radius: 999px; }
+  .photo .ph-mark { font-family: var(--display); font-style: italic; color: rgba(244,236,224,0.5); font-size: 1.4rem; }
+  .welcome h2 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); color: var(--oxblood); }
+  .welcome p { color: var(--ink-dim); margin: 20px 0; }
+  .welcome .read-more { color: var(--oxblood); }
+
+  /* ── Bloque de datos (horario/dirección/teléfono) ── */
+  .facts { margin-top: 30px; border-top: 1px solid var(--line); }
+  .fact { display: grid; grid-template-columns: 130px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  @media (max-width: 460px) { .fact { grid-template-columns: 1fr; gap: 4px; } }
+  .fact .k { font-family: var(--body); font-size: 0.7rem; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--coral-dk); padding-top: 3px; }
+  .fact .v { font-size: 0.98rem; }
+  .fact .v a { color: var(--oxblood); font-weight: 600; text-decoration: none; }
+  .fact .v a:hover { text-decoration: underline; }
+  .fact .v .muted { color: var(--ink-dim); font-size: 0.9rem; }
+
+  /* ── Nuestra comida (carta) ── */
+  .food { background: var(--cream-2); }
+  .food .head { text-align: center; max-width: 60ch; margin: 0 auto clamp(40px,6vw,64px); }
+  .food .head .eyebrow { color: var(--coral-dk); display: block; margin-bottom: 16px; }
+  .food .head h2 { font-size: clamp(2.4rem, 6vw, 4rem); color: var(--oxblood); }
+  .food .head p { color: var(--ink-dim); margin-top: 18px; }
+  .menu-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 64px; max-width: 900px; margin: 0 auto; }
+  @media (max-width: 760px) { .menu-grid { grid-template-columns: 1fr; } }
+  .menu-item { display: flex; align-items: baseline; gap: 12px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .menu-item .name { font-family: var(--display); font-weight: 500; font-size: 1.22rem; color: var(--ink); }
+  .menu-item .dots { flex: 1; border-bottom: 1px dotted var(--line); transform: translateY(-5px); min-width: 16px; }
+  .menu-item .price { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--oxblood); white-space: nowrap; }
+  .tag-v { color: #000; font-size: 0.6rem; border: 1px solid #999; border-radius: 4px; padding: 1px 5px; vertical-align: middle; margin-left: 7px; letter-spacing: 0.08em; font-weight: 700; }
+  .food .foot { text-align: center; margin-top: 44px; }
+  .food .foot .muted { color: var(--ink-dim); font-size: 0.9rem; margin-top: 18px; }
+
+  /* ── Banda de reservas ── */
+  .reserve-band { background: var(--oxblood); color: var(--cream); text-align: center; }
+  .reserve-band .inner { padding: clamp(64px, 9vw, 120px) 0; }
+  .reserve-band .eyebrow { color: var(--coral); display: block; margin-bottom: 18px; }
+  .reserve-band h2 { font-size: clamp(2.6rem, 8vw, 5.2rem); font-weight: 500; }
+  .reserve-band p { max-width: 54ch; margin: 22px auto 0; color: rgba(244,236,224,0.85); }
+  .reserve-channels { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin-top: 38px; }
+
+  /* ── Reseñas / Instagram ── */
+  .social .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px,5vw,56px); }
+  @media (max-width: 760px) { .social .wrap { grid-template-columns: 1fr; } }
+  .social-card { border: 1px solid var(--line); border-radius: 6px; padding: 38px 34px; }
+  .social-card .eyebrow { color: var(--coral-dk); }
+  .social-card h3 { font-size: 1.9rem; color: var(--oxblood); margin: 14px 0 6px; }
+  .stars { color: var(--coral); font-size: 1.3rem; letter-spacing: 3px; }
+  .social-card p { color: var(--ink-dim); margin: 14px 0 22px; }
+
+  /* ── Pie ── */
+  footer.site-footer { background: var(--oxblood-2); color: var(--cream); padding: clamp(50px,7vw,80px) 0 40px; }
+  .foot-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 32px; padding-bottom: 36px; border-bottom: 1px solid var(--line-cream); }
+  .foot-brand { font-family: var(--display); font-size: 2rem; font-weight: 600; letter-spacing: 0.05em; }
+  .foot-brand small { display: block; font-family: var(--body); font-size: 0.6rem; letter-spacing: 0.3em; font-weight: 700; margin-top: 6px; opacity: 0.8; }
+  .foot-cols { display: flex; flex-wrap: wrap; gap: 48px; }
+  .foot-col h4 { font-family: var(--body); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; color: var(--coral); margin: 0 0 14px; }
+  .foot-col a, .foot-col div { display: block; color: rgba(244,236,224,0.85); text-decoration: none; font-size: 0.95rem; margin-bottom: 8px; }
+  .foot-col a:hover { color: var(--cream); }
+  .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 28px; font-size: 0.8rem; color: rgba(244,236,224,0.6); }
+
+  /* ── Modal de reservas ── */
+  .modal-backdrop { position: fixed; inset: 0; z-index: 90; background: rgba(20,10,7,0.74); backdrop-filter: blur(4px); display: none; align-items: center; justify-content: center; padding: 20px; }
+  .modal-backdrop.open { display: flex; }
+  .modal { background: var(--cream); color: var(--ink); border-radius: 10px; width: 100%; max-width: 410px; padding: 22px 22px 24px; position: relative; animation: pop 0.22s ease; max-height: calc(100vh - 28px); overflow-y: auto; }
+  @keyframes pop { from { transform: translateY(12px) scale(0.98); opacity: 0; } to { transform: none; opacity: 1; } }
+  .modal h3 { font-size: 1.4rem; color: var(--oxblood); }
+  .modal .muted { color: var(--ink-dim); font-size: 0.86rem; margin: 4px 0 15px; }
+  .modal .close { position: absolute; top: 16px; right: 18px; background: none; border: 0; color: var(--ink-dim); font-size: 1.8rem; cursor: pointer; line-height: 1; }
+  .res-opt { display: flex; align-items: center; gap: 14px; width: 100%; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 11px; text-decoration: none; color: var(--ink); cursor: pointer; font-family: var(--body); font-size: 1rem; transition: border-color 0.2s, background 0.2s; }
+  .res-opt:hover { border-color: var(--coral); background: #fffdf9; }
+  .res-opt:focus-visible { outline: 2px solid var(--coral); outline-offset: 2px; }
+  .res-opt .em { font-size: 1.5rem; width: 30px; text-align: center; flex-shrink: 0; }
+  .res-opt .t { flex: 1; }
+  .res-opt .t b { display: block; font-weight: 700; }
+  .res-opt .t span { font-size: 0.85rem; color: var(--ink-dim); }
+  .res-opt.soon { opacity: 0.6; cursor: default; }
+  .res-opt.soon:hover { border-color: var(--line); background: #fff; }
+  .res-opt .badge { font-size: 0.66rem; color: var(--coral-dk); border: 1px solid var(--coral); border-radius: 5px; padding: 2px 6px; font-weight: 700; }
+
+  /* Revelado suave al entrar en viewport */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.16,1,0.3,1); will-change: opacity, transform; }
+  /* Direcciones: entra desde un lado o desde abajo */
+  .reveal.from-left  { transform: translateX(-36px); }
+  .reveal.from-right { transform: translateX(36px); }
+  .reveal.from-up    { transform: translateY(28px); }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* Revelado escalonado: cada hijo de la lista entra en secuencia */
+  .stagger > * { opacity: 0; transform: translateY(22px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.16,1,0.3,1); will-change: opacity, transform; }
+  .stagger.in > * { opacity: 1; transform: none; }
+  .stagger.in > *:nth-child(1)  { transition-delay: 0s; }
+  .stagger.in > *:nth-child(2)  { transition-delay: .05s; }
+  .stagger.in > *:nth-child(3)  { transition-delay: .10s; }
+  .stagger.in > *:nth-child(4)  { transition-delay: .15s; }
+  .stagger.in > *:nth-child(5)  { transition-delay: .20s; }
+  .stagger.in > *:nth-child(6)  { transition-delay: .25s; }
+  .stagger.in > *:nth-child(7)  { transition-delay: .30s; }
+  .stagger.in > *:nth-child(8)  { transition-delay: .35s; }
+  .stagger.in > *:nth-child(9)  { transition-delay: .40s; }
+  .stagger.in > *:nth-child(10) { transition-delay: .45s; }
+  .stagger.in > *:nth-child(11) { transition-delay: .50s; }
+  .stagger.in > *:nth-child(12) { transition-delay: .55s; }
+  .stagger.in > *:nth-child(n+13) { transition-delay: .6s; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal, .stagger > * { opacity: 1 !important; transform: none !important; transition: none !important; }
+  }
+
+  /* ─────────── TEMA BLANCO · texto negro · sombras ─────────── */
+  body { color: #000; }
+  h1, h2, h3 { text-shadow: 0 1px 2px rgba(0,0,0,0.10); }
+
+  /* Hero en claro */
+  .hero { color: #111; }
+  .hero-bg {
+    background:
+      radial-gradient(90% 70% at 72% 18%, rgba(0,0,0,0.04), transparent 60%),
+      linear-gradient(160deg, #ffffff, #f3f3f3 55%, #e9e9e9);
+  }
+  .hero-bg::after {
+    background: radial-gradient(130% 120% at 50% 35%, transparent 58%, rgba(0,0,0,0.05));
+  }
+  .hero .brand-big, .hero .tagline { text-shadow: 0 2px 12px rgba(0,0,0,0.12); }
+  .hero .brand-sub { opacity: 0.8; }
+  .scroll-cue { color: #444; opacity: 0.85; }
+  .scroll-cue .arrow { background: linear-gradient(#444, transparent); }
+
+  /* Nav oscuro por defecto (sobre hero claro) */
+  .site-nav .brand { color: #111; }
+  .site-nav .btn-ghost-nav { color: #111; border-color: rgba(0,0,0,0.2); background: rgba(255,255,255,0.55); }
+  .burger span { background: #111; }
+  .site-nav.scrolled { box-shadow: 0 2px 16px rgba(0,0,0,0.08); }
+
+  /* Menú desplegable en blanco */
+  .menu-overlay { background: #fff; }
+  .menu-overlay a, .menu-overlay .close { color: #111; }
+
+  /* Bandas antes oscuras → blancas con texto negro */
+  .band, .reserve-band { background: #fff; color: #000; }
+  .promo p, .reserve-band p { color: #444; }
+  .btn-outline-cream { color: #111; border-color: rgba(0,0,0,0.28); }
+  .btn-outline-cream:hover { border-color: #111; }
+
+  /* Sombras en tarjetas, fotos y botones */
+  .social-card, .modal { box-shadow: 0 8px 28px rgba(0,0,0,0.10); }
+  .res-opt { box-shadow: 0 3px 12px rgba(0,0,0,0.06); }
+  .food { background: #f6f4f1; box-shadow: inset 0 1px 0 rgba(0,0,0,0.05), inset 0 -1px 0 rgba(0,0,0,0.05); }
+  .photo { box-shadow: 0 14px 40px rgba(0,0,0,0.16); }
+  .btn-coral { box-shadow: 0 5px 16px rgba(0,0,0,0.22); }
+  .reserve-band .inner { position: relative; }
+
+  /* ───────── Fotos reales (añadidas) ───────── */
+  /* Hero con foto de la fachada en B/N + capa oscura, texto blanco */
+  .hero { color: var(--cream); }
+  .hero-bg {
+    background:
+      linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.42) 45%, rgba(0,0,0,0.78) 100%),
+      url('img/fachada.jpg') center 38%/cover no-repeat;
+    filter: grayscale(1) contrast(1.04);
+  }
+  .hero-bg::after {
+    background: radial-gradient(130% 120% at 50% 30%, transparent 48%, rgba(0,0,0,0.5));
+  }
+  .hero .brand-big { text-shadow: 0 2px 26px rgba(0,0,0,0.55); }
+  .hero .tagline { text-shadow: 0 2px 16px rgba(0,0,0,0.6); }
+  .hero .brand-sub { opacity: 0.95; text-shadow: 0 1px 10px rgba(0,0,0,0.6); }
+  .scroll-cue { color: var(--cream); opacity: 0.85; }
+  .scroll-cue .arrow { background: linear-gradient(var(--cream), transparent); }
+  /* nav sobre hero oscuro: texto claro hasta hacer scroll */
+  .site-nav:not(.scrolled) .brand { color: #fff; }
+  .site-nav:not(.scrolled) .btn-ghost-nav { color: #fff; border-color: rgba(255,255,255,0.4); background: rgba(0,0,0,0.18); }
+  .site-nav:not(.scrolled) .burger span { background: #fff; }
+
+  /* Foto real dentro de la sección bienvenida */
+  .photo.has-img { padding: 0; }
+  .photo > img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+  .photo.bw > img { filter: grayscale(1) contrast(1.03); transition: filter .5s ease; }
+  .photo.bw:hover > img { filter: grayscale(0); }
+
+  /* ── Galería de ambiente ── */
+  .ambiente { padding: clamp(56px,8vw,96px) 0; background: #fff; }
+  .ambiente .head { text-align: center; max-width: 60ch; margin: 0 auto clamp(28px,4vw,44px); }
+  .ambiente .head .eyebrow { color: #000; }
+  .ambiente .head h2 { font-family: var(--display); font-size: clamp(2rem,4.6vw,3.2rem); color: #000; margin: 12px 0 10px; line-height: 1.04; }
+  .ambiente .head p { color: var(--ink-dim); }
+  .gallery { display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; }
+  .gallery figure { margin: 0; position: relative; overflow: hidden; border-radius: 14px; box-shadow: 0 10px 30px rgba(0,0,0,0.12); background: #eee; }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s cubic-bezier(.16,1,.3,1); }
+  .gallery figure:hover img { transform: scale(1.05); }
+  .gallery .g-bw img { filter: grayscale(1) contrast(1.03); transition: filter .5s ease, transform .7s cubic-bezier(.16,1,.3,1); }
+  .gallery .g-bw:hover img { filter: grayscale(0); }
+  .gallery .g-cap { position: absolute; left: 12px; bottom: 11px; z-index: 2; color: #fff; font-size: 0.74rem; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; text-shadow: 0 2px 10px rgba(0,0,0,0.6); }
+  .gallery figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 55%, rgba(0,0,0,0.45)); opacity: 0.85; }
+  .g-tall { grid-column: span 4; aspect-ratio: 3/4; }
+  .g-wide { grid-column: span 8; aspect-ratio: 16/10; }
+  .g-sq   { grid-column: span 6; aspect-ratio: 4/3; }
+  @media (max-width: 760px) {
+    .gallery { gap: 10px; }
+    .g-tall { grid-column: span 6; }
+    .g-wide { grid-column: span 12; }
+    .g-sq   { grid-column: span 6; aspect-ratio: 1/1; }
+  }
+  /* Etiqueta halal */
+  .halal-badge { display:inline-flex; align-items:center; gap:7px; border:1.5px solid #000; border-radius:999px; padding:5px 13px; font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; font-weight:700; color:#000; }
+
+  /* ───────── Reserva web (modal guiado) ───────── */
+  .rw-form { display:grid; gap:9px; margin:2px 0 4px; }
+  .rw-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .rw-field { display:flex; flex-direction:column; gap:4px; }
+  .rw-field > span, .rw-field > label { font-size:0.7rem; font-weight:700; letter-spacing:0.08em; color:#000; text-transform:uppercase; }
+  .rw-form input, .rw-form select { font-family:var(--body); font-size:1rem; padding:9px 11px; border:1px solid var(--line); border-radius:10px; background:#fff; color:#000; font-weight:500; width:100%; }
+  .rw-form input:focus, .rw-form select:focus { outline:2px solid #000; outline-offset:1px; border-color:#000; }
+  .rw-chips { display:flex; gap:8px; }
+  .rw-chip { flex:1; display:flex; align-items:center; justify-content:center; border:1px solid var(--line); border-radius:10px; padding:9px 8px; cursor:pointer; font-weight:600; font-size:0.92rem; transition:background .18s, border-color .18s, color .18s; }
+  .rw-chip input { position:absolute; opacity:0; width:0; height:0; }
+  .rw-chip.on { border-color:#000; background:#000; color:#fff; }
+  .rw-check { display:flex; align-items:center; gap:10px; font-weight:600; font-size:0.9rem; color:#333; cursor:pointer; padding:2px 0; }
+  .rw-check input { width:18px; height:18px; accent-color:#000; flex-shrink:0; }
+  .rw-go { width:100%; justify-content:center; margin-top:4px; }
+  .rw-alt { margin-top:13px; padding-top:12px; border-top:1px solid var(--line); }
+  .rw-alt-title { font-size:0.7rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--ink-dim); text-align:center; margin-bottom:10px; }
+  .rw-brands { display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+  .res-brand { display:flex; align-items:center; gap:9px; border:1px solid var(--line); border-radius:12px; padding:10px; text-decoration:none; color:#000; position:relative; background:#fff; transition:border-color .2s, box-shadow .2s; }
+  .res-brand:hover { border-color:#000; box-shadow:0 5px 16px rgba(0,0,0,.08); }
+  .res-brand.soon, .res-brand.soon:hover { cursor:default; border-color:var(--line); box-shadow:none; opacity:.9; }
+  .res-brand .logo { width:30px; height:30px; flex-shrink:0; display:flex; align-items:center; justify-content:center; }
+  .res-brand .logo svg { display:block; }
+  .res-brand .bt { display:flex; flex-direction:column; line-height:1.15; }
+  .res-brand .bt b { font-size:0.9rem; }
+  .res-brand .bt span { font-size:0.66rem; color:var(--ink-dim); letter-spacing:.02em; }
+  .res-brand .mini { position:absolute; top:7px; right:8px; font-size:0.54rem; letter-spacing:0.1em; text-transform:uppercase; font-weight:700; color:#777; border:1px solid #d6d2cc; border-radius:4px; padding:1px 4px; }
+  .rw-call { display:block; text-align:center; margin-top:15px; font-size:0.85rem; color:var(--ink-dim); text-decoration:none; }
+  .rw-call b { color:#000; }
+  .rw-call:hover { color:#000; }
+  /* paso final */
+  .rw-done { text-align:center; }
+  .rw-done .big { font-family:var(--display); font-size:1.5rem; margin:2px 0 8px; color:#000; }
+  .rw-done > p { color:var(--ink-dim); font-size:0.9rem; margin:0 0 15px; }
+  .rw-summary { background:#f6f4f1; border-radius:10px; padding:11px 14px; font-size:0.9rem; text-align:left; margin:0 0 16px; }
+  .rw-summary div { display:flex; justify-content:space-between; gap:12px; padding:2px 0; }
+  .rw-summary .k { color:var(--ink-dim); }
+  .rw-summary .v { font-weight:600; text-align:right; }
+  .rw-done .btn { width:100%; justify-content:center; margin-bottom:10px; }
+  .rw-done .cal { background:#fff; color:#000; border:1px solid #000; }
+  .rw-done .again { background:none; border:none; color:var(--ink-dim); font-size:0.82rem; cursor:pointer; text-decoration:underline; }
+  .rw-note { font-size:0.78rem; color:var(--ink-dim); margin-top:4px; }
+  @media (max-width:460px){ .rw-row, .rw-brands { grid-template-columns:1fr; } }
+
+  /* Mini calendario */
+  .rw-cal { border:1px solid var(--line); border-radius:12px; padding:9px 10px 9px; background:#fff; }
+  .rw-cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:6px; }
+  .rw-cal-head .m { font-weight:700; font-size:0.85rem; text-transform:capitalize; }
+  .rw-cal-nav { display:flex; gap:5px; }
+  .rw-cal-nav button { width:26px; height:26px; border:1px solid var(--line); background:#fff; border-radius:7px; cursor:pointer; font-size:1rem; line-height:1; color:#000; display:flex; align-items:center; justify-content:center; padding:0; font-family:var(--body); }
+  .rw-cal-nav button:hover:not(:disabled){ border-color:#000; }
+  .rw-cal-nav button:disabled{ opacity:.3; cursor:default; }
+  .rw-cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:2px; }
+  .rw-cal-grid .dow { text-align:center; font-size:0.6rem; font-weight:700; letter-spacing:0.04em; color:var(--ink-dim); text-transform:uppercase; padding:1px 0 3px; }
+  .rw-cal-grid .empty { height:30px; }
+  .rw-cal-grid button.day { height:30px; border:none; background:none; border-radius:7px; cursor:pointer; font-family:var(--body); font-size:0.84rem; color:#000; padding:0; transition:background .15s, color .15s; }
+  .rw-cal-grid button.day:hover:not(:disabled){ background:#f0ede8; }
+  .rw-cal-grid button.day.today { box-shadow:inset 0 0 0 1.5px var(--line); }
+  .rw-cal-grid button.day.sel,
+  .rw-cal-grid button.day.sel:hover:not(:disabled) { background:#000; color:#fff; }
+  .rw-cal-grid button.day:disabled { color:#cfcac3; cursor:default; }
+  .rw-cal-sel { margin-top:7px; font-size:0.76rem; color:var(--ink-dim); text-align:center; }
+  .rw-cal-sel b { color:#000; }
+
+  /* Imágenes: fade-in suave al cargar (evita el efecto "a trozos") */
+  .gallery img.fade, .photo > img.fade { opacity:0; }
+  .gallery img.fade.ready, .photo > img.fade.ready { opacity:1; transition:opacity .7s ease; }
+
+  /* Pie en claro */
+  footer.site-footer { background: #f7f5f2; color: #111; box-shadow: inset 0 1px 0 rgba(0,0,0,0.06); }
+  .foot-top { border-bottom-color: rgba(0,0,0,0.12); }
+  .foot-col a, .foot-col div { color: #444; }
+  .foot-col a:hover { color: #000; }
+  .foot-brand small { opacity: 1; color: #555; }
+  .foot-bottom { color: #777; border-top-color: rgba(0,0,0,0.10); }
+
+  /* ── Formulario de eventos ── */
+  .eventos { background: #fff; }
+  .eventos .wrap { max-width: 760px; }
+  .ev-head { text-align: center; margin-bottom: clamp(32px, 5vw, 48px); }
+  .ev-head h2 { font-size: clamp(2.2rem, 5vw, 3.2rem); }
+  .ev-head p { color: var(--ink-dim); max-width: 50ch; margin: 16px auto 0; }
+  .ev-form { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .ev-field.full { grid-column: 1 / -1; }
+  .ev-field label { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; margin-bottom: 7px; color: #333; }
+  .ev-field input, .ev-field select, .ev-field textarea {
+    width: 100%; padding: 12px 14px; border: 1px solid rgba(0,0,0,0.22); border-radius: 8px;
+    font-family: var(--body); font-size: 1rem; background: #fff; color: #000;
+    box-shadow: inset 0 1px 2px rgba(0,0,0,0.05);
+  }
+  .ev-field textarea { min-height: 92px; resize: vertical; }
+  .ev-field input:focus, .ev-field select:focus, .ev-field textarea:focus { outline: 2px solid #000; outline-offset: 1px; border-color: #000; }
+  .ev-submit { grid-column: 1 / -1; margin-top: 6px; }
+  @media (max-width: 640px) { .ev-form { grid-template-columns: 1fr; } }
+
+  /* ── Páginas legales ── */
+  .foot-legal { display: flex; flex-wrap: wrap; gap: 18px; }
+  .foot-legal a { color: #666; text-decoration: none; font-size: 0.8rem; }
+  .foot-legal a:hover { color: #000; text-decoration: underline; }
+  .legal-modal { position: fixed; inset: 0; z-index: 95; background: #fff; display: none; overflow-y: auto; }
+  .legal-modal.open { display: block; }
+  .legal-modal .legal-inner { max-width: 760px; margin: 0 auto; padding: clamp(64px, 9vw, 96px) clamp(20px, 5vw, 40px); }
+  .legal-modal .legal-close { position: fixed; top: 18px; right: clamp(16px, 4vw, 32px); width: 46px; height: 46px; border: 1px solid rgba(0,0,0,0.2); background: #fff; border-radius: 999px; font-size: 1.7rem; line-height: 1; cursor: pointer; color: #000; box-shadow: 0 6px 20px rgba(0,0,0,0.12); }
+  .legal-doc { display: none; }
+  .legal-doc.show { display: block; }
+  .legal-doc h2 { font-size: clamp(2rem, 5vw, 2.9rem); color: var(--oxblood); margin-bottom: 6px; }
+  .legal-doc h3 { font-family: var(--display); font-weight: 500; font-size: 1.3rem; margin: 30px 0 8px; color: #111; }
+  .legal-doc p, .legal-doc li { color: #333; font-size: 0.98rem; line-height: 1.7; }
+  .legal-doc ul { padding-left: 1.1rem; margin: 8px 0; }
+  .legal-doc a { color: var(--oxblood); }
+  .legal-note { background: #f4f4f4; border-left: 3px solid #000; padding: 12px 16px; font-size: 0.9rem; margin: 16px 0 28px; color: #555; }
+  .legal-updated { color: #888; font-size: 0.82rem; margin-top: 36px; }
+
+  /* ── Asistente IA (chat de reservas) ── */
+  .ai-fab { position: fixed; right: 20px; bottom: 92px; z-index: 80; width: 60px; height: 60px; display: inline-flex; align-items: center; justify-content: center; background: #000; color: #fff; border: 0; border-radius: 50%; font-size: 1.5rem; cursor: pointer; box-shadow: 0 10px 28px rgba(0,0,0,0.32); transition: transform 0.15s, background 0.2s; }
+  .ai-fab:hover { background: #222; transform: scale(1.06); }
+  .ai-fab::after { content: ''; position: absolute; inset: 0; border-radius: 50%; animation: aipulse 2.6s infinite; pointer-events: none; }
+  @keyframes aipulse { 0% { box-shadow: 0 0 0 0 rgba(0,0,0,0.32); } 70% { box-shadow: 0 0 0 16px rgba(0,0,0,0); } 100% { box-shadow: 0 0 0 0 rgba(0,0,0,0); } }
+  .ai-chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 12px; }
+  .ai-chip { border: 1px solid rgba(0,0,0,0.2); background: #fff; color: #111; border-radius: 999px; padding: 8px 14px; font-size: 0.84rem; cursor: pointer; font-family: var(--body); transition: all 0.15s; }
+  .ai-chip:hover { background: #000; color: #fff; border-color: #000; }
+  .ai-typing { display: inline-flex; gap: 4px; align-items: center; }
+  .ai-typing i { width: 6px; height: 6px; background: #999; border-radius: 50%; display: inline-block; animation: aidot 1.2s infinite; }
+  .ai-typing i:nth-child(2) { animation-delay: 0.2s; }
+  .ai-typing i:nth-child(3) { animation-delay: 0.4s; }
+  @keyframes aidot { 0%, 60%, 100% { transform: translateY(0); opacity: 0.4; } 30% { transform: translateY(-4px); opacity: 1; } }
+  .ai-actions { display: flex; flex-wrap: wrap; gap: 8px; align-self: flex-start; }
+  .ai-actions a { display: inline-flex; align-items: center; gap: 6px; background: #000; color: #fff; text-decoration: none; border-radius: 999px; padding: 9px 14px; font-size: 0.84rem; font-weight: 600; }
+  .ai-actions a.sec { background: #fff; color: #111; border: 1px solid rgba(0,0,0,0.25); }
+  .ai-panel { position: fixed; right: 18px; bottom: 18px; z-index: 85; width: min(380px, calc(100vw - 36px)); height: min(560px, calc(100vh - 36px)); background: #fff; border: 1px solid rgba(0,0,0,0.12); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.28); display: none; flex-direction: column; overflow: hidden; }
+  .ai-panel.open { display: flex; }
+  .ai-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; border-bottom: 1px solid rgba(0,0,0,0.1); }
+  .ai-head b { font-family: var(--display); font-size: 1.1rem; }
+  .ai-head .sub { font-size: 0.7rem; color: #777; margin-top: 2px; }
+  .ai-head button { background: none; border: 0; font-size: 1.6rem; cursor: pointer; line-height: 1; color: #333; }
+  .ai-msgs { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .ai-msg { max-width: 86%; padding: 10px 13px; border-radius: 14px; font-size: 0.92rem; line-height: 1.5; white-space: pre-wrap; word-wrap: break-word; }
+  .ai-msg.bot { background: #f2f2f2; color: #111; align-self: flex-start; border-bottom-left-radius: 4px; }
+  .ai-msg.me { background: #000; color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+  .ai-msg a { color: inherit; font-weight: 700; text-decoration: underline; }
+  .ai-form { display: flex; gap: 8px; padding: 12px; border-top: 1px solid rgba(0,0,0,0.1); }
+  .ai-form input { flex: 1; padding: 11px 14px; border: 1px solid rgba(0,0,0,0.22); border-radius: 999px; font-family: var(--body); font-size: 0.95rem; }
+  .ai-form input:focus { outline: 2px solid #000; outline-offset: 1px; }
+  .ai-form button { background: #000; color: #fff; border: 0; border-radius: 999px; width: 46px; font-size: 1rem; cursor: pointer; }
+  .ai-note { font-size: 0.64rem; color: #999; text-align: center; padding: 0 12px 10px; }
+  @media (max-width: 480px) { .ai-panel { right: 8px; bottom: 8px; } .ai-fab { right: 16px; bottom: 86px; } }
+
+  /* ───────── Parte 1 · atmósfera ───────── */
+  /* Grano fino de película sobre todo el contenido (no sobre nav ni modal) */
+  .grain {
+    position: fixed; inset: 0; z-index: 3; pointer-events: none;
+    opacity: 0.05; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 160px 160px;
+  }
+  @media (prefers-reduced-motion: reduce) { .grain { opacity: 0.03; } }
+
+  /* Zoom lento (Ken Burns) de la foto de portada */
+  .hero-bg { animation: kenburns 28s ease-in-out infinite alternate; transform-origin: 62% 42%; will-change: transform; }
+  @keyframes kenburns { from { transform: scale(1); } to { transform: scale(1.085); } }
+
+  /* Zoom suave al pasar el ratón por la foto de bienvenida */
+  .photo.has-img > img { transition: transform .7s cubic-bezier(.16,1,.3,1), filter .5s ease; }
+  .photo.has-img:hover > img { transform: scale(1.045); }
+
+  /* ───────── Parte 2 · cabecera viva + sección activa ───────── */
+  /* Barra de progreso de lectura */
+  .scroll-progress {
+    position: fixed; top: 0; left: 0; height: 2px; width: 0; z-index: 80;
+    background: var(--coral-dk); transition: width .08s linear; pointer-events: none;
+  }
+  /* La cabecera se compacta un poco más al bajar */
+  .site-nav .brand { transition: color .3s, font-size .3s; }
+  .site-nav.scrolled .brand { font-size: 1.28rem; }
+  /* Sección activa resaltada en el menú desplegable */
+  .menu-overlay a { transition: color .2s; }
+  .menu-overlay a.active::after {
+    content: ""; display: block; height: 2px; width: 46%;
+    margin: 7px auto 0; background: currentColor; border-radius: 2px;
+  }
+
+  /* ───────── Parte 3 · cinta de platos ───────── */
+  .marquee {
+    background: #000; color: var(--cream); overflow: hidden;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .marquee-track {
+    display: inline-flex; align-items: center; white-space: nowrap;
+    padding: 14px 0; animation: marq 36s linear infinite; will-change: transform;
+  }
+  .marquee:hover .marquee-track { animation-play-state: paused; }
+  .marquee span {
+    font-family: var(--display); font-weight: 500;
+    font-size: clamp(1rem, 2.3vw, 1.4rem); letter-spacing: 0.015em; padding: 0 0.55em;
+  }
+  .marquee i { font-style: normal; opacity: 0.4; font-size: 0.7em; padding: 0 0.1em; }
+  @keyframes marq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ───────── Parte 4 · apartados ───────── */
+  /* Etiqueta "Abierto ahora" en vivo */
+  .open-pill { display: inline-flex; align-items: center; gap: 6px; font-family: var(--body); font-size: 0.62rem; letter-spacing: 0.09em; text-transform: uppercase; font-weight: 700; padding: 3px 10px; border-radius: 999px; vertical-align: middle; margin-left: 8px; white-space: nowrap; }
+  .open-pill .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+  .open-pill.is-open { background: #111; color: #fff; }
+  .open-pill.is-open .dot { animation: pillblink 2s ease-in-out infinite; }
+  .open-pill.is-closed { color: var(--ink-dim); border: 1px solid var(--line); }
+  @keyframes pillblink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+
+  /* Preguntas frecuentes */
+  .faq { background: #fff; }
+  .faq-head { text-align: center; margin-bottom: clamp(18px, 2.6vw, 28px); }
+  .faq-head .eyebrow { color: var(--coral-dk); display: block; margin-bottom: 9px; }
+  .faq-head h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); color: var(--oxblood); }
+  .faq-list { max-width: 620px; margin: 0 auto; }
+  .faq-list details { border-bottom: 1px solid var(--line); }
+  .faq-list summary { cursor: pointer; list-style: none; padding: 13px 38px 13px 2px; position: relative; font-family: var(--display); font-weight: 500; font-size: 1rem; color: var(--ink); }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary::after { content: "+"; position: absolute; right: 6px; top: 10px; font-size: 1.35rem; line-height: 1; color: var(--ink-dim); transition: transform .25s ease; }
+  .faq-list details[open] summary::after { transform: rotate(45deg); }
+  .faq-list details p { margin: -2px 0 14px; color: var(--ink-dim); max-width: 62ch; font-size: 0.92rem; }
+  /* ───────── Reseñas (carrusel) ───────── */
+  .reviews { background: var(--cream-2); }
+  .rev-head { text-align: center; margin-bottom: clamp(22px, 3.2vw, 38px); }
+  .rev-head .eyebrow { color: var(--coral-dk); display: block; margin-bottom: 9px; }
+  .rev-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.5rem); color: var(--oxblood); }
+  .rev-rating { margin-top: 11px; font-size: 0.95rem; color: var(--ink-dim); }
+  .rev-rating .s { color: #000; letter-spacing: 2px; margin-right: 7px; }
+  .rev-rating b { color: #000; font-weight: 700; }
+  .rev-carousel { overflow: hidden; }
+  .rev-track { display: flex; gap: 20px; will-change: transform; }
+  .rev-card { flex: 0 0 calc((100% - 40px) / 3); box-sizing: border-box; background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 24px 22px; display: flex; flex-direction: column; gap: 11px; }
+  .rev-card .cs { color: #000; letter-spacing: 2px; font-size: 0.92rem; }
+  .rev-card .q { font-family: var(--display); font-weight: 500; font-size: 1.02rem; line-height: 1.45; color: var(--ink); margin: 0; }
+  .rev-card .who { margin-top: auto; padding-top: 6px; display: flex; flex-direction: column; gap: 2px; }
+  .rev-card .who .nm { font-family: var(--body); font-weight: 700; font-size: 0.88rem; color: #000; }
+  .rev-card .who .dt { font-size: 0.72rem; letter-spacing: 0.03em; color: var(--ink-dim); }
+  .rev-cta { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-top: clamp(24px, 3.6vw, 38px); }
+  @media (max-width: 900px) { .rev-card { flex-basis: calc((100% - 20px) / 2); } }
+  @media (max-width: 620px) { .rev-track { gap: 14px; } .rev-card { flex-basis: 100%; } }
+
+  /* Cómo llegar / mapa */
+  .llegar { background: var(--cream-2); }
+  .llegar-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(28px, 5vw, 56px); align-items: stretch; }
+  @media (max-width: 880px) { .llegar-grid { grid-template-columns: 1fr; } }
+  .map-wrap {
+    position: relative; border-radius: 14px; overflow: hidden; min-height: 340px;
+    border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0,0,0,.10); background: #efede9;
+  }
+  .map-embed { width: 100%; height: 100%; min-height: 340px; border: 0; display: block; filter: grayscale(1) contrast(1.05); position: relative; z-index: 1; background: transparent; }
+  /* Mapa estilizado de reserva (se ve si el embebido está bloqueado, p.ej. dentro del visor de Claude) */
+  .map-fallback { position: absolute; inset: 0; z-index: 0; display: grid; place-items: center;
+    background:
+      repeating-linear-gradient(0deg, transparent 0 37px, rgba(0,0,0,.055) 37px 38px),
+      repeating-linear-gradient(90deg, transparent 0 45px, rgba(0,0,0,.055) 45px 46px),
+      #efede9; }
+  .map-fallback::before { content: ""; position: absolute; inset: 0; background:
+      linear-gradient(55deg, transparent 46%, rgba(0,0,0,.08) 46% 48.5%, transparent 48.5%),
+      linear-gradient(-28deg, transparent 61%, rgba(0,0,0,.07) 61% 63.5%, transparent 63.5%),
+      linear-gradient(12deg, transparent 29%, rgba(0,0,0,.05) 29% 31%, transparent 31%); }
+  .map-fallback .pin { position: relative; width: 18px; height: 18px; border-radius: 50%; background: #111; box-shadow: 0 0 0 6px rgba(0,0,0,.08), 0 6px 14px rgba(0,0,0,.3); }
+  .map-fallback .pin::after { content: ""; position: absolute; inset: -16px; border: 1px solid rgba(0,0,0,.3); border-radius: 50%; animation: ping 2.6s ease-out infinite; }
+  @keyframes ping { 0% { transform: scale(.5); opacity: .7; } 100% { transform: scale(1.6); opacity: 0; } }
+  .map-label { position: absolute; left: 12px; bottom: 12px; z-index: 2; pointer-events: none; background: #111; color: #fff; font-size: 0.72rem; letter-spacing: 0.03em; padding: 6px 11px; border-radius: 8px; white-space: nowrap; font-weight: 700; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+  .map-wrap .corner { position: absolute; right: 12px; top: 12px; z-index: 2; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: #111; background: rgba(255,255,255,.92); padding: 6px 10px; border-radius: 8px; text-decoration: none; font-weight: 700; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
+  .map-wrap .corner:hover { background: #fff; }
+  /* Mapa: consentimiento antes de cargar Google Maps */
+  .map-embed:not(.loaded) { display: none; }
+  .map-consent { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; border: 0; cursor: pointer; background: rgba(246,244,241,0.72); color: var(--ink); text-align: center; padding: 20px; font-family: var(--body); transition: background .2s ease; }
+  .map-consent:hover { background: rgba(246,244,241,0.55); }
+  .map-consent .mc-ico { font-size: 1.6rem; line-height: 1; }
+  .map-consent .mc-main { font-weight: 800; font-size: 1.02rem; letter-spacing: .01em; }
+  .map-consent .mc-sub { font-size: 0.72rem; color: var(--ink-dim); max-width: 26ch; line-height: 1.4; }
+  .map-wrap.map-on .map-consent { display: none; }
+  /* Aviso de privacidad bajo los formularios */
+  .form-legal { margin: 12px 0 0; font-size: 0.76rem; color: var(--ink-dim); text-align: center; line-height: 1.4; }
+  .form-legal a { color: inherit; text-decoration: underline; }
+  .llegar-info { display: flex; flex-direction: column; justify-content: center; }
+  .llegar-info .eyebrow { color: var(--coral-dk); display: block; margin-bottom: 12px; }
+  .llegar-info h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); color: var(--oxblood); }
+  .llegar-info p { color: var(--ink-dim); margin: 16px 0 0; }
+  .metro { display: flex; flex-wrap: wrap; gap: 14px; margin: 22px 0 2px; }
+  .metro .line { display: inline-flex; align-items: center; gap: 8px; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+  .metro .m { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; background: #111; color: #fff; font-size: 0.68rem; font-weight: 800; }
+  .llegar-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+
+  /* ── Micro-animaciones (Parte 2) ── */
+  section[id] { scroll-margin-top: clamp(64px, 9vh, 88px); }
+  .btn-ghost-nav { will-change: transform; }
+  .btn-ghost-nav:active { transform: scale(0.97); }
+  .is-magnetic { transition: transform 0.3s cubic-bezier(0.16,1,0.3,1); will-change: transform; }
+  .site-nav.nav-hidden { transform: translateY(-105%); }
+  .menu-overlay a { position: relative; }
+  .menu-overlay a::after { content: ""; position: absolute; left: 50%; right: 50%; bottom: 2px;
+    height: 2px; background: currentColor; transition: left 0.4s cubic-bezier(0.16,1,0.3,1), right 0.4s cubic-bezier(0.16,1,0.3,1); }
+  .menu-overlay a:hover::after { left: 0; right: 0; }
+  @media (hover: none) { .menu-overlay a::after { display: none; } }
+  @media (prefers-reduced-motion: reduce) {
+    .is-magnetic { transition: none; }
+    .site-nav.nav-hidden { transform: none; }
+  }
+
+  /* ── Menú con filtros (Parte 4) ── */
+  .menu-filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+    max-width: 900px; margin: 0 auto clamp(22px, 3vw, 30px); }
+  .mf-btn { font-family: var(--body); font-size: 0.88rem; font-weight: 600; letter-spacing: 0.02em;
+    padding: 8px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: transparent;
+    color: var(--ink-dim); cursor: pointer; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .15s ease; }
+  .mf-btn:hover { border-color: var(--ink); color: var(--ink); }
+  .mf-btn.is-active { background: #000; color: #fff; border-color: #000; }
+  .mf-btn:active { transform: scale(0.96); }
+  .mf-btn:focus-visible { outline: 2px solid #000; outline-offset: 2px; }
+  .menu-grid { transition: opacity .24s ease, transform .24s cubic-bezier(.16,1,.3,1); }
+  .menu-grid.swapping { opacity: 0; transform: translateY(8px); }
+  .menu-item[hidden] { display: none; }
+  @media (prefers-reduced-motion: reduce) { .menu-grid.swapping { opacity: 1; transform: none; } }
+
+  /* ── Lightbox galería (Parte 3) ── */
+  .gallery figure { cursor: zoom-in; }
+  .gallery figure:focus-visible { outline: 2px solid #000; outline-offset: 4px; }
+  html.lb-lock, html.lb-lock body { overflow: hidden; }
+  .lightbox { position: fixed; inset: 0; z-index: 2100; display: none;
+    align-items: center; justify-content: center; background: rgba(8,8,8,0.96); }
+  .lightbox.open { display: flex; }
+  .lb-stage { margin: 0; max-width: min(92vw, 1180px); max-height: 86vh;
+    display: flex; flex-direction: column; align-items: center; gap: 14px; }
+  .lb-img { max-width: 100%; max-height: 80vh; object-fit: contain; border-radius: 10px;
+    background: #111; box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+    opacity: 0; transform: scale(0.98); transition: opacity .35s ease, transform .4s cubic-bezier(.16,1,.3,1); }
+  .lightbox.ready .lb-img { opacity: 1; transform: none; }
+  .lb-cap { color: rgba(244,236,224,0.88); font-size: 0.78rem; letter-spacing: 0.14em;
+    text-transform: uppercase; font-weight: 700; text-align: center; }
+  .lb-close, .lb-nav { position: absolute; border: 0; color: #fff; cursor: pointer;
+    background: rgba(255,255,255,0.1); border-radius: 50%; display: grid; place-items: center;
+    transition: background .2s ease, transform .2s ease; }
+  .lb-close { top: 18px; right: 20px; width: 46px; height: 46px; font-size: 1.9rem; line-height: 1; }
+  .lb-nav { top: 50%; transform: translateY(-50%); width: 54px; height: 54px; font-size: 2rem; }
+  .lb-prev { left: 18px; } .lb-next { right: 18px; }
+  .lb-close:hover, .lb-nav:hover { background: rgba(255,255,255,0.22); }
+  .lb-nav:active { transform: translateY(-50%) scale(0.92); }
+  .lb-count { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%);
+    color: rgba(244,236,224,0.7); font-size: 0.78rem; letter-spacing: 0.12em; }
+  @media (max-width: 680px) {
+    .lb-nav { width: 44px; height: 44px; font-size: 1.7rem; }
+    .lb-prev { left: 8px; } .lb-next { right: 8px; }
+    .lb-img { max-height: 72vh; }
+    .lb-close { top: 12px; right: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .lb-img { transition: none; opacity: 1; transform: none; }
+  }
+
+  /* ── Intro de marca (preloader) ── */
+  html.intro-lock, html.intro-lock body { overflow: hidden; }
+  .intro { display: none; position: fixed; inset: 0; z-index: 2000; pointer-events: none; }
+  .intro.show { display: block; }
+  .intro-panel { position: fixed; left: 0; width: 100%; height: 55vh; background: #0a0a0a;
+    transition: transform .85s cubic-bezier(.76,0,.24,1); will-change: transform; }
+  .intro-top { top: 0; }
+  .intro-bottom { bottom: 0; }
+  .intro-logo { position: fixed; inset: 0; z-index: 2001; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 16px; text-align: center; transition: opacity .4s ease; }
+  .intro-word { font-family: var(--display); font-weight: 600; color: var(--cream);
+    font-size: clamp(2.6rem, 9vw, 5rem); letter-spacing: 0.06em; line-height: 1;
+    opacity: 0; transform: translateY(16px); animation: introWord .7s cubic-bezier(.16,1,.3,1) .15s forwards; }
+  .intro-line { width: 0; height: 1px; background: rgba(244,236,224,0.55);
+    animation: introLine .7s cubic-bezier(.16,1,.3,1) .5s forwards; }
+  .intro-sub { font-family: var(--body); color: rgba(244,236,224,0.6);
+    font-size: clamp(0.68rem, 2vw, 0.8rem); letter-spacing: 0.34em; text-transform: uppercase;
+    opacity: 0; animation: introSub .7s ease .55s forwards; }
+  @keyframes introWord { to { opacity: 1; transform: none; } }
+  @keyframes introLine { to { width: clamp(90px, 22vw, 170px); } }
+  @keyframes introSub  { to { opacity: 1; } }
+  .intro.open .intro-top    { transform: translateY(-100%); }
+  .intro.open .intro-bottom { transform: translateY(100%); }
+  .intro.open .intro-logo   { opacity: 0; }
+  @media (prefers-reduced-motion: reduce) {
+    .intro-word, .intro-line, .intro-sub { animation: none !important; opacity: 1 !important; transform: none !important; }
+    .intro-line { width: clamp(90px, 22vw, 170px); }
+  }
+</style>
+</head>
+<body>
+
+<!-- ───────── INTRO DE MARCA ───────── -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-panel intro-top"></div>
+  <div class="intro-panel intro-bottom"></div>
+  <div class="intro-logo">
+    <span class="intro-word">Coshary</span>
+    <span class="intro-line"></span>
+    <span class="intro-sub">Árabe palestina · Halal</span>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollBar" aria-hidden="true"></div>
+
+<!-- ───────── NAV ───────── -->
+<header class="site-nav" id="siteNav">
+  <a href="#top" class="brand" aria-label="Coshary, inicio">
+    <img src="logo/coshary-logo-white.png" class="brand-logo brand-logo-light" alt="Coshary · Árabe palestina · Halal" width="700" height="235" />
+    <img src="logo/coshary-logo-dark.png" class="brand-logo brand-logo-dark" alt="" aria-hidden="true" width="700" height="235" />
+  </a>
+  <div class="nav-right">
+    <a href="tel:+34691734097" class="btn-ghost-nav">Para llevar</a>
+    <a href="#" class="btn btn-coral nav-reserve" data-reserve>Reservar</a>
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<nav class="menu-overlay" id="menuOverlay" aria-label="Menú principal">
+  <button class="close" id="menuClose" aria-label="Cerrar menú">&times;</button>
+  <a href="#plato" data-navlink>El plato</a>
+  <a href="#carta" data-navlink>La carta</a>
+  <a href="#ambiente" data-navlink>El local</a>
+  <a href="#reservas" data-navlink>Reservas</a>
+  <a href="#eventos" data-navlink>Eventos</a>
+  <a href="#faq" data-navlink>Preguntas</a>
+  <a href="#ubicacion" data-navlink>Dónde estamos</a>
+</nav>
+
+<!-- ───────── HERO ───────── -->
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="brand-big">Coshary</div>
+    <div class="brand-sub">Comida árabe palestina · Halal · Poble-sec, Barcelona</div>
+    <p class="tagline">Life is too short to have a bad meal.</p>
+  </div>
+  <div class="scroll-cue"><span>Descubre</span><span class="arrow"></span></div>
+</section>
+
+<!-- ───────── CINTA DE PLATOS ───────── -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Hummus</span><i>◆</i><span>Falafel</span><i>◆</i><span>Mutabal</span><i>◆</i><span>Tabulé</span><i>◆</i><span>Warak enab</span><i>◆</i><span>Mohamara</span><i>◆</i><span>Fattoush</span><i>◆</i><span>Labne</span><i>◆</i><span>Musaka</span><i>◆</i><span>Ful</span><i>◆</i><span>100% Halal</span><i>◆</i><span>Hecho a mano</span><i>◆</i><span>Hummus</span><i>◆</i><span>Falafel</span><i>◆</i><span>Mutabal</span><i>◆</i><span>Tabulé</span><i>◆</i><span>Warak enab</span><i>◆</i><span>Mohamara</span><i>◆</i><span>Fattoush</span><i>◆</i><span>Labne</span><i>◆</i><span>Musaka</span><i>◆</i><span>Ful</span><i>◆</i><span>100% Halal</span><i>◆</i><span>Hecho a mano</span><i>◆</i>
+  </div>
+</div>
+
+<!-- ───────── BREADCRUMB ───────── -->
+<div class="breadcrumb">
+  <div class="wrap">
+    <span>Inicio</span><span class="sep">→</span>
+    <span>Restaurantes</span><span class="sep">→</span>
+    <span>Barcelona</span><span class="sep">→</span>
+    <b>Coshary</b>
+  </div>
+</div>
+
+<!-- ───────── PROMO ───────── -->
+<section class="band promo reveal">
+  <div class="wrap">
+    <span class="eyebrow" style="color:var(--coral);">Nuestro plato bandera</span>
+    <h2 style="margin-top:18px;">COMBINADO COSHARY</h2>
+    <p>Nuestra gran bandeja para compartir: hummus, mutabal, mohamara, labne, falafel recién hecho, warak enab (hojas de parra rellenas), ensalada y pan. La mesa palestina al completo, generosa y para mojar. Hay combinado vegetariano y combinado de carne o pollo — todo halal.</p>
+    <div class="cta-row">
+      <a href="#carta" class="btn btn-outline-cream">Ver la carta</a>
+      <a href="#" class="btn btn-coral" data-reserve>Reservar mesa</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── BIENVENIDA ───────── -->
+<section class="block welcome" id="plato">
+  <div class="wrap">
+    <div class="photo has-img bw reveal from-left">
+      <img src="img/interior.jpg" alt="Interior de Coshary: comedor con plantas colgantes y luces cálidas" loading="lazy" width="1300" height="975" />
+    </div>
+    <div class="reveal from-right">
+      <span class="eyebrow" style="color:var(--coral-dk);">Bienvenidos a Coshary</span>
+      <h2 style="margin-top:16px;">Cocina árabe palestina<br>en Barcelona</h2>
+      <p>Coshary es cocina árabe palestina en el corazón de Poble-sec: hummus, mutabal, mohamara y labne para mojar, falafel recién hecho, warak enab y combinados generosos para compartir. Todo <strong>halal</strong>.</p>
+      <p>Comida honesta y de verdad, con la hospitalidad de siempre. <em>Life is too short to have a bad meal.</em></p>
+      <a href="#carta" class="read-more link-underline">Ver la carta</a>
+      <div style="margin-top:18px;"><span class="halal-badge">✓ 100% Halal</span></div>
+
+      <div class="facts">
+        <div class="fact"><div class="k">Horario</div><div class="v">Todos los días · 12:00–23:00 <span class="open-pill" id="openPill" aria-live="polite"></span></div></div>
+        <div class="fact"><div class="k">Dirección</div><div class="v">Plaça del Sortidor 16, 08004 Barcelona<div class="muted"><a href="https://www.google.com/maps/place/Coshary/@41.3724917,2.1601794,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a3001d3aaa87:0x193f3c42351afa1a!8m2!3d41.3724917!4d2.1627543!16s%2Fg%2F11z3nyln76" target="_blank" rel="noopener">Ver en Google Maps →</a></div></div></div>
+        <div class="fact"><div class="k">Teléfono</div><div class="v"><a href="tel:+34691734097">691 73 40 97</a></div></div>
+        <div class="fact"><div class="k">Email</div><div class="v"><a href="mailto:restaurantcoshary@gmail.com">restaurantcoshary@gmail.com</a></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── CARTA ───────── -->
+<section class="block food" id="carta">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">Nuestra comida · Halal</span>
+      <h2>Mezze palestino,<br>hecho como en casa</h2>
+      <p>Una selección de la carta. Todo se prepara al momento con ingredientes frescos. La carta completa —con ensaladas, bebidas y cócteles— te espera en la mesa.</p>
+    </div>
+    <div class="menu-filters" role="tablist" aria-label="Filtrar la carta">
+      <button class="mf-btn is-active" type="button" data-filter="all" role="tab" aria-selected="true">Todo</button>
+      <button class="mf-btn" type="button" data-filter="veg" role="tab" aria-selected="false">Vegetariano</button>
+      <button class="mf-btn" type="button" data-filter="carne" role="tab" aria-selected="false">Carne</button>
+      <button class="mf-btn" type="button" data-filter="pollo" role="tab" aria-selected="false">Pollo</button>
+    </div>
+    <div class="menu-grid stagger">
+      <div class="menu-item"><span class="name">Hummus</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">8,00 €</span></div>
+      <div class="menu-item"><span class="name">Mutabal</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">8,50 €</span></div>
+      <div class="menu-item"><span class="name">Mohamara</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">8,50 €</span></div>
+      <div class="menu-item"><span class="name">Labne</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">7,00 €</span></div>
+      <div class="menu-item"><span class="name">Fatet homus</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">10,00 €</span></div>
+      <div class="menu-item"><span class="name">Ful (habas)</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">8,00 €</span></div>
+      <div class="menu-item"><span class="name">Tabulé</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">9,00 €</span></div>
+      <div class="menu-item"><span class="name">Fattoush</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">9,00 €</span></div>
+      <div class="menu-item"><span class="name">Plato falafel</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">11,50 €</span></div>
+      <div class="menu-item"><span class="name">Warak enab (hojas de parra)</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">8,90 €</span></div>
+      <div class="menu-item"><span class="name">Musaka con arroz</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">14,90 €</span></div>
+      <div class="menu-item"><span class="name">Pita falafel</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">5,50 €</span></div>
+      <div class="menu-item"><span class="name">Pita pollo / carne</span><span class="dots"></span><span class="price">6,50 €</span></div>
+      <div class="menu-item"><span class="name">Combinado vegetariano Coshary</span><span class="tag-v">VEG</span><span class="dots"></span><span class="price">17,50 €</span></div>
+      <div class="menu-item"><span class="name">Combinado carne</span><span class="dots"></span><span class="price">18,50 €</span></div>
+      <div class="menu-item"><span class="name">Combinado pollo</span><span class="dots"></span><span class="price">18,50 €</span></div>
+    </div>
+    <div class="foot reveal">
+      <a href="#" class="btn btn-coral" data-reserve>Reservar mesa</a>
+      <div class="muted">Todo halal. Muchas opciones veganas y vegetarianas. Dinos si tienes alergias — adaptamos los platos siempre que podemos.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── AMBIENTE / GALERÍA ───────── -->
+<section class="ambiente" id="ambiente">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow">El local</span>
+      <h2>Mesa para compartir</h2>
+      <p>Un comedor luminoso en Poble-sec, lleno de plantas y luz cálida, donde la comida se pone en el centro y se moja en compañía. Pasa el ratón por las fotos.</p>
+    </div>
+    <div class="gallery stagger">
+      <figure class="g-wide">
+        <img src="img/plato-combo.jpg" alt="Combinado Coshary: hummus, mutabal, mohamara, falafel, warak enab y ensalada" loading="lazy" />
+        <figcaption class="g-cap">Combinado Coshary</figcaption>
+      </figure>
+      <figure class="g-tall">
+        <img src="img/falafel-plato.jpg" alt="Plato de falafel con tahini, hummus con aceitunas y ensalada fresca en Coshary" loading="lazy" />
+        <figcaption class="g-cap">Falafel del día</figcaption>
+      </figure>
+      <figure class="g-tall">
+        <img src="img/celebracion.jpg" alt="Grupo celebrando un cumpleaños alrededor de la mesa en Coshary" loading="lazy" />
+        <figcaption class="g-cap">Celebraciones</figcaption>
+      </figure>
+      <figure class="g-tall g-bw">
+        <img src="img/amigos.jpg" alt="Grupo de amigos compartiendo mezze en Coshary" loading="lazy" />
+        <figcaption class="g-cap">Entre amigos</figcaption>
+      </figure>
+      <figure class="g-tall g-bw">
+        <img src="img/familia.jpg" alt="Familia disfrutando de una comida árabe palestina en Coshary" loading="lazy" />
+        <figcaption class="g-cap">Como en casa</figcaption>
+      </figure>
+      <figure class="g-sq">
+        <img src="img/pareja.jpg" alt="Pareja disfrutando de dos platos de mezze con pan y bebidas en Coshary" loading="lazy" />
+        <figcaption class="g-cap">Clientes felices</figcaption>
+      </figure>
+      <figure class="g-sq">
+        <img src="img/plato-mezze.jpg" alt="Plato de mezze con hummus, labne, falafel y pan recién hecho" loading="lazy" />
+        <figcaption class="g-cap">Recién hecho</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── RESERVAS ───────── -->
+<section class="reserve-band" id="reservas">
+  <div class="inner wrap reveal">
+    <span class="eyebrow">Reserva tu mesa</span>
+    <h2>Te guardamos<br>un sitio</h2>
+    <p>Elige día y hora en un momento y te llevamos a WhatsApp con la reserva ya escrita. Pronto también desde TheFork y Google.</p>
+    <div class="reserve-channels">
+      <a href="#" class="btn btn-coral" data-reserve>Reservar mesa</a>
+      <a href="https://wa.me/34691734097?text=Hola%2C%20quiero%20reservar%20mesa%20en%20Coshary" target="_blank" rel="noopener" class="btn btn-outline-cream">💬 WhatsApp directo</a>
+    </div>
+    <a href="tel:+34691734097" class="rw-call" style="margin-top:20px; color:rgba(0,0,0,.55);">¿Prefieres llamar? <b>691 73 40 97</b></a>
+  </div>
+</section>
+
+<!-- ───────── EVENTOS ───────── -->
+<section class="block eventos" id="eventos">
+  <div class="wrap reveal">
+    <div class="ev-head">
+      <span class="eyebrow" style="color:var(--coral-dk);">Eventos y grupos</span>
+      <h2 style="margin-top:14px; color:var(--oxblood);">¿Celebras algo?</h2>
+      <p>Cumpleaños, comidas de empresa o grupos grandes. Cuéntanos y te preparamos una propuesta — te respondemos por WhatsApp al momento.</p>
+    </div>
+    <form class="ev-form" id="evForm" novalidate>
+      <div class="ev-field"><label for="evNombre">Nombre</label><input id="evNombre" name="nombre" autocomplete="name" required></div>
+      <div class="ev-field"><label for="evTel">Teléfono</label><input id="evTel" name="tel" type="tel" inputmode="tel" autocomplete="tel"></div>
+      <div class="ev-field"><label for="evFecha">Fecha</label><input id="evFecha" name="fecha" type="date"></div>
+      <div class="ev-field"><label for="evPax">Nº de personas</label><input id="evPax" name="pax" type="number" min="1" inputmode="numeric"></div>
+      <div class="ev-field full"><label for="evTipo">Tipo de evento</label><select id="evTipo" name="tipo"><option>Cumpleaños</option><option>Comida de empresa</option><option>Grupo grande</option><option>Otro</option></select></div>
+      <div class="ev-field full"><label for="evMsg">Mensaje (opcional)</label><textarea id="evMsg" name="msg" placeholder="Alergias, hora aproximada, lo que necesites…"></textarea></div>
+      <button type="submit" class="btn btn-coral ev-submit">💬 Enviar por WhatsApp</button>
+      <p class="form-legal">Al enviar aceptas nuestra <a href="#" data-legal="privacidad">Política de privacidad</a>.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ───────── PREGUNTAS FRECUENTES ───────── -->
+<section class="block faq" id="faq">
+  <div class="wrap">
+    <div class="faq-head reveal">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Antes de venir</h2>
+    </div>
+    <div class="faq-list stagger">
+      <details>
+        <summary>¿Es todo halal?</summary>
+        <p>Sí. Toda nuestra carne es halal y cocinamos comida árabe palestina casera, recién hecha cada día.</p>
+      </details>
+      <details>
+        <summary>¿Tenéis opciones vegetarianas y veganas?</summary>
+        <p>Muchas. Hummus, mutabal, mohamara, falafel, tabulé, fattoush, ful… buena parte de la carta es de origen vegetal. Pregúntanos y te recomendamos.</p>
+      </details>
+      <details>
+        <summary>¿Puedo reservar para un grupo?</summary>
+        <p>Sí. Desde la web puedes reservar hasta 10 personas. Para grupos más grandes, cumpleaños o comidas de empresa, escríbenos por WhatsApp y te preparamos una propuesta.</p>
+      </details>
+      <details>
+        <summary>¿Hacéis comida para llevar?</summary>
+        <p>Sí, puedes pedir para llevar llamando al 691 73 40 97. Te decimos el tiempo de preparación en el momento.</p>
+      </details>
+      <details>
+        <summary>¿Cómo reservo mesa?</summary>
+        <p>Pulsa «Reservar», elige día, hora y número de personas, y te llevamos a WhatsApp con la reserva ya escrita. La confirmamos según disponibilidad.</p>
+      </details>
+      <details>
+        <summary>¿Dónde estáis y cómo llego?</summary>
+        <p>En Plaça del Sortidor 16, en Poble-sec. Metro Poble-sec (L3) y Paral·lel (L2 y L3), ambos a pocos minutos a pie.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── RESEÑAS (reales de Google) ───────── -->
+<section class="block reviews" id="opiniones">
+  <div class="wrap">
+    <div class="rev-head reveal">
+      <span class="eyebrow">Reseñas</span>
+      <h2>Lo que dicen de Coshary</h2>
+      <div class="rev-rating"><span class="s">★★★★★</span><b>4,8</b> · 65 opiniones en Google</div>
+    </div>
+    <div class="rev-carousel" id="revCarousel" aria-label="Reseñas de clientes en Google">
+      <div class="rev-track" id="revTrack">
+        <article class="rev-card">
+          <div class="cs">★★★★★</div>
+          <p class="q">Excelente trato, comida muy buena vegetariana y variada.</p>
+          <div class="who"><span class="nm">Álvaro Foronda</span><span class="dt">Hace 4 días · Google</span></div>
+        </article>
+        <article class="rev-card">
+          <div class="cs">★★★★★</div>
+          <p class="q">Excelente lugar para comer, la comida riquísima, y el trato y servicio increíble! Los dueños son super amables y cálidos. Nos hicieron sentir súper bien. Puedes comer o adentro o afuera, nosotros cenamos allí. Sin duda volveremos y lo recomiendo 100% 🇵🇸🫶</p>
+          <div class="who"><span class="nm">Claudio Vignone</span><span class="dt">Hace 9 meses · Google</span></div>
+        </article>
+        <article class="rev-card">
+          <div class="cs">★★★★★</div>
+          <p class="q">Fui con mi pareja a cenar, y de un plato combinado comimos los 2. Definitivamente regresaré. Platos super ricos, atención buena y buenos precios. Cuentan con varias opciones vegetarianas y platos de carne también.</p>
+          <div class="who"><span class="nm">Mayra Serpa</span><span class="dt">Hace 5 meses · Google</span></div>
+        </article>
+        <article class="rev-card">
+          <div class="cs">★★★★★</div>
+          <p class="q">Todo buenísimo, platos muy generosos para compartir y acabar bien llenos. Falafels y postres buenísimos 👌🏽 Muy buena opción para vegetarianos, aunque también sirven opciones con carnes 😄</p>
+          <div class="who"><span class="nm">Eduardo Ruano</span><span class="dt">Hace 4 meses · Google</span></div>
+        </article>
+        <article class="rev-card">
+          <div class="cs">★★★★★</div>
+          <p class="q">El mejor restaurante Palestino al que hemos ido!! Los dueños son excelentes anfitriones y hasta nos han regalado un postre 🥰 Comida de calidad y a muy buen precio! Nuestro nuevo restaurante de barrio preferido ✨</p>
+          <div class="who"><span class="nm">Florencia Sanguinetti</span><span class="dt">Hace 9 meses · Google</span></div>
+        </article>
+      </div>
+    </div>
+    <div class="rev-cta">
+      <a href="https://maps.app.goo.gl/fKcgFcTQcUeGUPvEA" target="_blank" rel="noopener" class="btn btn-coral">Ver las 65 opiniones en Google →</a>
+      <a href="https://maps.app.goo.gl/fKcgFcTQcUeGUPvEA" target="_blank" rel="noopener" class="btn btn-outline">Dejar tu reseña</a>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── CÓMO LLEGAR / MAPA ───────── -->
+<section class="block llegar" id="ubicacion">
+  <div class="wrap">
+    <div class="llegar-grid">
+      <div class="map-wrap reveal from-left">
+        <div class="map-fallback" aria-hidden="true"><span class="pin"></span></div>
+        <iframe class="map-embed" data-src="https://www.google.com/maps?q=Coshary%2C%20Pla%C3%A7a%20del%20Sortidor%2016%2C%2008004%20Barcelona&z=16&output=embed" loading="lazy" title="Mapa de Coshary en Plaça del Sortidor, Barcelona" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <button class="map-consent" type="button" id="mapConsent" aria-label="Ver el mapa de Google">
+          <span class="mc-ico" aria-hidden="true">📍</span>
+          <span class="mc-main">Ver mapa</span>
+          <span class="mc-sub">Al abrirlo se carga Google Maps, que puede instalar cookies de Google.</span>
+        </button>
+        <span class="map-label">Coshary · Plaça del Sortidor 16</span>
+        <a class="corner" href="https://www.google.com/maps/place/Coshary/@41.3724917,2.1601794,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a3001d3aaa87:0x193f3c42351afa1a!8m2!3d41.3724917!4d2.1627543!16s%2Fg%2F11z3nyln76" target="_blank" rel="noopener">Abrir en Maps ↗</a>
+      </div>
+      <div class="llegar-info reveal from-right">
+        <span class="eyebrow">Cómo llegar</span>
+        <h2>Dónde estamos</h2>
+        <p>En el corazón de Poble-sec, en la tranquila Plaça del Sortidor. Fácil de llegar en metro y a un paso del Paral·lel.</p>
+        <div class="facts">
+          <div class="fact"><div class="k">Dirección</div><div class="v">Plaça del Sortidor 16<div class="muted">08004 Barcelona</div></div></div>
+          <div class="fact"><div class="k">Horario</div><div class="v">Todos los días · 12:00–23:00</div></div>
+        </div>
+        <div class="metro">
+          <span class="line"><span class="m">L3</span> Poble-sec</span>
+          <span class="line"><span class="m">L2</span> Paral·lel</span>
+          <span class="line"><span class="m">L3</span> Paral·lel</span>
+        </div>
+        <div class="llegar-cta">
+          <a href="https://www.google.com/maps/dir/?api=1&destination=Coshary+Pla%C3%A7a+del+Sortidor+16+Barcelona" target="_blank" rel="noopener" class="btn btn-coral">Cómo llegar →</a>
+          <a href="tel:+34691734097" class="btn btn-outline">Llamar 691 73 40 97</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PIE ───────── -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">Coshary<small>COMIDA ÁRABE PALESTINA · HALAL · BARCELONA</small></div>
+      <div class="foot-cols">
+        <div class="foot-col">
+          <h4>Visítanos</h4>
+          <div>Plaça del Sortidor 16</div>
+          <div>08004 Barcelona</div>
+          <a href="https://www.google.com/maps/place/Coshary/@41.3724917,2.1601794,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a3001d3aaa87:0x193f3c42351afa1a!8m2!3d41.3724917!4d2.1627543!16s%2Fg%2F11z3nyln76" target="_blank" rel="noopener">Cómo llegar →</a>
+        </div>
+        <div class="foot-col">
+          <h4>Contacto</h4>
+          <a href="tel:+34691734097">691 73 40 97</a>
+          <a href="mailto:restaurantcoshary@gmail.com">restaurantcoshary@gmail.com</a>
+          <a href="https://wa.me/34691734097" target="_blank" rel="noopener">WhatsApp →</a>
+        </div>
+        <div class="foot-col">
+          <h4>Reseñas</h4>
+          <a href="https://maps.app.goo.gl/fKcgFcTQcUeGUPvEA" target="_blank" rel="noopener">Opiniones en Google</a>
+          <a href="#" data-reserve>Reservar</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Coshary · ESBUJE S.L · CIF B93925840</span>
+      <div class="foot-legal">
+        <a href="#" data-legal="aviso">Aviso legal</a>
+        <a href="#" data-legal="privacidad">Privacidad</a>
+        <a href="#" data-legal="cookies">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ───────── BOTÓN FLOTANTE WHATSAPP ───────── -->
+<a class="ai-fab wa-fab" href="https://wa.me/34691734097?text=Hola%2C%20quiero%20reservar%20mesa%20en%20Coshary" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.163 5.335 5.5.001 12.05.001c3.2 0 6.207 1.246 8.465 3.509a11.82 11.82 0 013.504 8.471c-.003 6.556-5.338 11.891-11.893 11.891a11.95 11.95 0 01-5.683-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.977-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+<!-- ───────── ASISTENTE IA (oculto; el botón ahora abre WhatsApp) ───────── -->
+<div class="ai-panel" id="aiPanel" role="dialog" aria-label="Asistente de reservas de Coshary">
+  <div class="ai-head">
+    <div><b>Asistente Coshary</b><div class="sub">Reservas · terraza o dentro</div></div>
+    <button id="aiClose" aria-label="Cerrar">&times;</button>
+  </div>
+  <div class="ai-msgs" id="aiMsgs"></div>
+  <div class="ai-chips" id="aiChips"></div>
+  <form class="ai-form" id="aiForm">
+    <input id="aiInput" autocomplete="off" placeholder="Escribe aquí…" aria-label="Tu mensaje" />
+    <button type="submit" aria-label="Enviar">➤</button>
+  </form>
+  <div class="ai-note">Asistente con IA. La reserva se confirma por WhatsApp según disponibilidad.</div>
+</div>
+
+<!-- ───────── PÁGINAS LEGALES ───────── -->
+<div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-label="Información legal">
+  <button class="legal-close" id="legalClose" aria-label="Cerrar">&times;</button>
+  <div class="legal-inner">
+
+    <!-- Aviso legal -->
+    <article class="legal-doc" data-doc="aviso">
+      <h2>Aviso legal</h2>
+      <div class="legal-note">Plantilla orientativa. Antes de publicarla en coshary.com, conviene revisarla con tu gestoría.</div>
+      <h3>Titular del sitio web</h3>
+      <p>
+        <b>Denominación social:</b> ESBUJE S.L<br>
+        <b>Nombre comercial:</b> Coshary<br>
+        <b>CIF:</b> B93925840<br>
+        <b>Registro Mercantil:</b> [pendiente — tomo, folio y hoja de la inscripción de ESBUJE S.L; lo facilita tu gestoría]<br>
+        <b>Domicilio:</b> Plaça del Sortidor 16, 08004 Barcelona<br>
+        <b>Teléfono:</b> +34 691 73 40 97<br>
+        <b>Email:</b> restaurantcoshary@gmail.com
+      </p>
+      <h3>Objeto</h3>
+      <p>Este sitio web tiene como finalidad ofrecer información sobre el restaurante Coshary y facilitar la reserva de mesa y la solicitud de eventos. El acceso y uso del sitio implica la aceptación de las presentes condiciones.</p>
+      <h3>Propiedad intelectual</h3>
+      <p>Los contenidos, textos, imágenes y marcas de este sitio son titularidad de ESBUJE S.L o se utilizan con la correspondiente autorización. Queda prohibida su reproducción sin consentimiento.</p>
+      <h3>Responsabilidad</h3>
+      <p>ESBUJE S.L no se responsabiliza del mal uso del sitio ni de los daños derivados de su utilización. Los precios y horarios son orientativos y pueden variar.</p>
+      <h3>Legislación aplicable</h3>
+      <p>Las presentes condiciones se rigen por la legislación española. Para cualquier controversia serán competentes los juzgados y tribunales de Barcelona.</p>
+      <p class="legal-updated">Última actualización: diciembre de 2026.</p>
+    </article>
+
+    <!-- Política de privacidad -->
+    <article class="legal-doc" data-doc="privacidad">
+      <h2>Política de privacidad</h2>
+      <div class="legal-note">Plantilla orientativa conforme al RGPD y la LOPDGDD. Conviene revisarla con tu gestoría.</div>
+      <h3>Responsable del tratamiento</h3>
+      <p>ESBUJE S.L (Coshary) · CIF B93925840 · Plaça del Sortidor 16, 08004 Barcelona · +34 691 73 40 97 · restaurantcoshary@gmail.com.</p>
+      <h3>¿Qué datos recogemos?</h3>
+      <p>Únicamente los datos que nos facilitas voluntariamente al usar el formulario de eventos o al escribirnos por WhatsApp o teléfono: nombre, teléfono y los detalles de tu solicitud (fecha, número de personas, mensaje).</p>
+      <h3>¿Para qué los usamos?</h3>
+      <ul>
+        <li>Gestionar reservas de mesa y solicitudes de eventos.</li>
+        <li>Responder a tus consultas.</li>
+      </ul>
+      <h3>Base legal</h3>
+      <p>El consentimiento que prestas al enviarnos tu solicitud.</p>
+      <h3>Conservación</h3>
+      <p>Conservamos tus datos el tiempo necesario para atender tu solicitud y durante los plazos legales aplicables. Después se eliminan.</p>
+      <h3>Destinatarios</h3>
+      <p>No cedemos tus datos a terceros salvo obligación legal. Al contactar por WhatsApp, la comunicación se gestiona a través de WhatsApp (Meta Platforms Ireland Ltd.), según sus propias condiciones.</p>
+      <h3>Tus derechos</h3>
+      <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a restaurantcoshary@gmail.com. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener">aepd.es</a>).</p>
+      <p class="legal-updated">Última actualización: diciembre de 2026.</p>
+    </article>
+
+    <!-- Política de cookies -->
+    <article class="legal-doc" data-doc="cookies">
+      <h2>Política de cookies</h2>
+      <div class="legal-note">Esta política refleja el estado actual de la web. Cuando conectemos TheFork, Google o analítica, habrá que actualizarla y, posiblemente, añadir un banner de consentimiento.</div>
+      <h3>¿Usamos cookies?</h3>
+      <p>Actualmente este sitio <b>no utiliza cookies propias ni de terceros de seguimiento o analítica</b>. No recopilamos tu actividad de navegación.</p>
+      <h3>Servicios externos</h3>
+      <p>La web carga las tipografías a través de Google Fonts (Google Ireland Ltd.), que puede recibir tu dirección IP al servir las fuentes. No se instalan cookies por ello. El mapa de ubicación de Google Maps solo se carga si pulsas «Ver mapa»; hasta entonces no se carga ni instala ninguna cookie, y al abrirlo lo haces de forma voluntaria.</p>
+      <h3>Cambios futuros</h3>
+      <p>Si en el futuro se añaden herramientas de reservas (TheFork, Reserva con Google) o medición de visitas, actualizaremos esta política e informaremos del uso de cookies, solicitando tu consentimiento cuando sea necesario.</p>
+      <p class="legal-updated">Última actualización: diciembre de 2026.</p>
+    </article>
+
+  </div>
+</div>
+
+<!-- ───────── MODAL RESERVAS ───────── -->
+<div class="modal-backdrop" id="resModal" role="dialog" aria-modal="true" aria-labelledby="resTitle">
+  <div class="modal">
+    <button class="close" aria-label="Cerrar" data-close>&times;</button>
+    <h3 id="resTitle">Reserva web</h3>
+    <p class="muted">Elige día y hora y te llevamos a WhatsApp con la reserva ya escrita.</p>
+
+    <form id="resForm" class="rw-form" novalidate>
+      <div class="rw-field"><span>Fecha</span>
+        <div class="rw-cal" id="rwCalWrap">
+          <div class="rw-cal-head">
+            <div class="m" id="rwCalM"></div>
+            <div class="rw-cal-nav">
+              <button type="button" id="rwPrev" aria-label="Mes anterior">‹</button>
+              <button type="button" id="rwNext" aria-label="Mes siguiente">›</button>
+            </div>
+          </div>
+          <div class="rw-cal-grid" id="rwCalGrid"></div>
+          <div class="rw-cal-sel" id="rwCalSel">Elige un día</div>
+        </div>
+        <input type="hidden" id="rwFecha" required>
+      </div>
+      <div class="rw-row">
+        <div class="rw-field"><label for="rwHora">Hora</label>
+          <select id="rwHora" required>
+            <option value="" disabled selected>Elegir…</option>
+          </select>
+        </div>
+        <div class="rw-field"><label for="rwPax">Personas (máx. 10)</label><input type="number" id="rwPax" min="1" max="10" inputmode="numeric" value="2" required></div>
+      </div>
+      <div class="rw-field"><span>Zona</span>
+        <div class="rw-chips" id="rwZona">
+          <label class="rw-chip on"><input type="radio" name="zona" value="Sala" checked>Sala</label>
+          <label class="rw-chip"><input type="radio" name="zona" value="Terraza">Terraza</label>
+        </div>
+      </div>
+      <div class="rw-row">
+        <div class="rw-field"><label for="rwNombre">Nombre</label><input type="text" id="rwNombre" autocomplete="name" required></div>
+        <div class="rw-field"><label for="rwTel">Teléfono</label><input type="tel" id="rwTel" inputmode="tel" autocomplete="tel" required></div>
+      </div>
+      <label class="rw-check"><input type="checkbox" id="rwCal" checked> Añadir la reserva a mi calendario</label>
+      <button type="submit" class="btn btn-coral rw-go">Continuar en WhatsApp →</button>
+      <div class="rw-note">La reserva se confirma por WhatsApp según disponibilidad.</div>
+      <p class="form-legal">Al continuar aceptas nuestra <a href="#" data-legal="privacidad">Política de privacidad</a>.</p>
+    </form>
+
+    <div class="rw-alt">
+      <div class="rw-alt-title">o reserva desde</div>
+      <div class="rw-brands">
+        <!-- TheFork: al activar la cuenta, cambia este div por <a href="ENLACE_THEFORK" target="_blank" rel="noopener"> y quita class soon / el <span class="mini"> -->
+        <div class="res-brand soon" title="Disponible al activar la cuenta">
+          <span class="logo" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="13" fill="#00645A"/><path d="M18.4 11.5c.7 0 1.2.6 1.2 1.3v6.6c0 1.9-1.2 3.5-2.9 4.2l.5 11.3c0 .9-.7 1.6-1.6 1.6s-1.6-.7-1.6-1.6l.5-11.3c-1.7-.7-2.9-2.3-2.9-4.2v-6.6c0-.7.5-1.3 1.2-1.3.6 0 1.1.5 1.2 1.1l.3 5.3c0 .4.3.6.6.6.4 0 .6-.3.6-.6l.3-5.3c.1-.6.5-1.1 1.2-1.1h-.1zm14.9-.5c2.3 0 4 2.5 4 6.3 0 3.1-1.2 5.4-3 6.1l.4 11c0 .9-.7 1.6-1.6 1.6s-1.6-.7-1.6-1.6l.4-18.9c0-.9.1-4.5 1.5-4.5h-.5z" fill="#fff"/></svg>
+          </span>
+          <span class="bt"><b>TheFork</b><span>Reserva online</span></span>
+          <span class="mini">pronto</span>
+        </div>
+        <!-- Reserva con Google: al conectar, cambia por <a href="ENLACE_GOOGLE" ...> y quita soon / mini -->
+        <div class="res-brand soon" title="Disponible al conectar con Google">
+          <span class="logo" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#4285F4" d="M47 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.9c-.6 3-2.3 5.5-4.9 7.2v6h7.9C44.5 38 47 31.9 47 24.5z"/><path fill="#34A853" d="M24 48c6.5 0 12-2.2 16-5.8l-7.9-6c-2.2 1.5-5 2.3-8.1 2.3-6.2 0-11.5-4.2-13.4-9.8H2.5v6.2C6.4 42.6 14.6 48 24 48z"/><path fill="#FBBC05" d="M10.6 28.7c-.5-1.5-.8-3-.8-4.7s.3-3.2.8-4.7v-6.2H2.5A23.9 23.9 0 0 0 0 24c0 3.9.9 7.5 2.5 10.9l8.1-6.2z"/><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.9 2.4 30.5 0 24 0 14.6 0 6.4 5.4 2.5 13.1l8.1 6.2C12.5 13.7 17.8 9.5 24 9.5z"/></svg>
+          </span>
+          <span class="bt"><b>Reserva con Google</b><span>Google y Maps</span></span>
+          <span class="mini">pronto</span>
+        </div>
+      </div>
+      <a class="rw-call" href="tel:+34691734097">¿Prefieres llamar? <b>691 73 40 97</b></a>
+    </div>
+  </div>
+</div>
+
+<!-- ───────── LIGHTBOX GALERÍA ───────── -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galería a pantalla completa" aria-hidden="true">
+  <button class="lb-close" type="button" aria-label="Cerrar galería">&times;</button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+  <button class="lb-nav lb-next" type="button" aria-label="Foto siguiente">&#8250;</button>
+  <figure class="lb-stage">
+    <img class="lb-img" src="" alt="" />
+    <figcaption class="lb-cap"></figcaption>
+  </figure>
+  <span class="lb-count" aria-hidden="true"></span>
+</div>
+
+<script>
+  (function () {
+    // ── Intro de marca: se muestra una vez por sesión ──
+    (function intro() {
+      var el = document.getElementById('intro');
+      if (!el) return;
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem('coshary_intro') === '1'; } catch (e) {}
+      if (seen || reduce) return;              // queda display:none, no se ve
+      var html = document.documentElement;
+      html.classList.add('intro-lock');
+      el.classList.add('show');
+      setTimeout(function () { el.classList.add('open'); }, 1050);
+      setTimeout(function () {
+        el.classList.remove('show');
+        html.classList.remove('intro-lock');
+      }, 1950);
+      try { sessionStorage.setItem('coshary_intro', '1'); } catch (e) {}
+    })();
+
+    // Nav: fondo crema al hacer scroll
+    var nav = document.getElementById('siteNav');
+    var bar = document.getElementById('scrollBar');
+    function onScroll() {
+      var y = window.scrollY;
+      nav.classList.toggle('scrolled', y > window.innerHeight * 0.7);
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (bar) bar.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    }
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+    // ── Nav se oculta al bajar y reaparece al subir ──
+    (function navAutoHide() {
+      var lastY = window.scrollY, ticking = false;
+      var menu = document.querySelector('.menu-overlay');
+      function update() {
+        var y = window.scrollY;
+        var menuOpen = menu && menu.classList.contains('open');
+        if (!menuOpen && y > window.innerHeight * 0.9) {
+          if (y > lastY + 6) nav.classList.add('nav-hidden');
+          else if (y < lastY - 6) nav.classList.remove('nav-hidden');
+        } else {
+          nav.classList.remove('nav-hidden');
+        }
+        lastY = y; ticking = false;
+      }
+      window.addEventListener('scroll', function () {
+        if (!ticking) { requestAnimationFrame(update); ticking = true; }
+      }, { passive: true });
+    })();
+
+    // ── Botones magnéticos (solo ratón fino, sin reduce-motion) ──
+    if (window.matchMedia('(hover:hover) and (pointer:fine)').matches &&
+        !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.nav-reserve, .btn-ghost-nav, .btn-coral').forEach(function (b) {
+        b.classList.add('is-magnetic');
+        b.addEventListener('pointermove', function (e) {
+          var r = b.getBoundingClientRect();
+          var mx = (e.clientX - (r.left + r.width / 2)) * 0.28;
+          var my = (e.clientY - (r.top + r.height / 2)) * 0.4;
+          b.style.transform = 'translate(' + mx.toFixed(1) + 'px,' + my.toFixed(1) + 'px)';
+        });
+        b.addEventListener('pointerleave', function () { b.style.transform = ''; });
+      });
+    }
+
+    // ── Lightbox: galería a pantalla completa ──
+    (function lightbox() {
+      var lb = document.getElementById('lightbox');
+      if (!lb) return;
+      var figs = [].slice.call(document.querySelectorAll('.gallery figure'));
+      if (!figs.length) return;
+      var items = figs.map(function (f) {
+        var img = f.querySelector('img');
+        var cap = f.querySelector('.g-cap');
+        return { src: img.getAttribute('src'), alt: img.getAttribute('alt') || '', cap: cap ? cap.textContent : '' };
+      });
+      var imgEl = lb.querySelector('.lb-img');
+      var capEl = lb.querySelector('.lb-cap');
+      var countEl = lb.querySelector('.lb-count');
+      var closeBtn = lb.querySelector('.lb-close');
+      var idx = 0, html = document.documentElement, lastFocus = null;
+
+      function show(i) {
+        idx = (i + items.length) % items.length;
+        var it = items[idx];
+        lb.classList.remove('ready');
+        imgEl.src = it.src; imgEl.alt = it.alt;
+        capEl.textContent = it.cap;
+        countEl.textContent = (idx + 1) + ' / ' + items.length;
+        requestAnimationFrame(function () { requestAnimationFrame(function () { lb.classList.add('ready'); }); });
+      }
+      function open(i) {
+        lastFocus = document.activeElement;
+        show(i);
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden', 'false');
+        html.classList.add('lb-lock');
+        closeBtn.focus();
+      }
+      function close() {
+        lb.classList.remove('open');
+        lb.setAttribute('aria-hidden', 'true');
+        html.classList.remove('lb-lock');
+        imgEl.src = '';
+        if (lastFocus && lastFocus.focus) lastFocus.focus();
+      }
+
+      figs.forEach(function (f, i) {
+        f.setAttribute('tabindex', '0');
+        f.setAttribute('role', 'button');
+        f.setAttribute('aria-label', 'Ampliar foto');
+        f.addEventListener('click', function () { open(i); });
+        f.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(i); }
+        });
+      });
+      closeBtn.addEventListener('click', close);
+      lb.querySelector('.lb-prev').addEventListener('click', function () { show(idx - 1); });
+      lb.querySelector('.lb-next').addEventListener('click', function () { show(idx + 1); });
+      lb.addEventListener('click', function (e) { if (e.target === lb) close(); });
+      document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        else if (e.key === 'ArrowLeft') show(idx - 1);
+        else if (e.key === 'ArrowRight') show(idx + 1);
+      });
+      // swipe en móvil
+      var sx = 0, sy = 0, swiping = false;
+      lb.addEventListener('touchstart', function (e) {
+        var t = e.changedTouches[0]; sx = t.clientX; sy = t.clientY; swiping = true;
+      }, { passive: true });
+      lb.addEventListener('touchend', function (e) {
+        if (!swiping) return; swiping = false;
+        var t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+        if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) { show(dx < 0 ? idx + 1 : idx - 1); }
+      }, { passive: true });
+    })();
+
+    // ── Menú de la carta con filtros ──
+    (function menuFilter() {
+      var grid = document.querySelector('.menu-grid');
+      var filters = document.querySelector('.menu-filters');
+      if (!grid || !filters) return;
+      var items = [].slice.call(grid.querySelectorAll('.menu-item'));
+      // Clasificar cada plato por su etiqueta VEG y su nombre (sin inventar datos)
+      items.forEach(function (it) {
+        var cats = [];
+        if (it.querySelector('.tag-v')) cats.push('veg');
+        var n = (it.querySelector('.name').textContent || '').toLowerCase();
+        if (n.indexOf('pollo') !== -1) cats.push('pollo');
+        if (n.indexOf('carne') !== -1) cats.push('carne');
+        it.dataset.cat = cats.join(' ') || 'otro';
+      });
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function swap(filter) {
+        items.forEach(function (it) {
+          var match = filter === 'all' || (' ' + it.dataset.cat + ' ').indexOf(' ' + filter + ' ') !== -1;
+          it.hidden = !match;
+        });
+      }
+      function apply(filter) {
+        if (reduce) { swap(filter); return; }
+        grid.classList.add('swapping');
+        setTimeout(function () { swap(filter); grid.classList.remove('swapping'); }, 230);
+      }
+      filters.querySelectorAll('.mf-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filters.querySelectorAll('.mf-btn').forEach(function (b) {
+            b.classList.remove('is-active'); b.setAttribute('aria-selected', 'false');
+          });
+          btn.classList.add('is-active'); btn.setAttribute('aria-selected', 'true');
+          apply(btn.dataset.filter);
+        });
+      });
+    })();
+
+    // Scrollspy: marca la sección activa en el menú
+    var spyLinks = Array.prototype.slice.call(document.querySelectorAll('.menu-overlay a[href^="#"]'));
+    var spySections = spyLinks.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+    if ('IntersectionObserver' in window) {
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var i = spySections.indexOf(en.target);
+          if (i < 0) return;
+          spyLinks.forEach(function (a, j) { a.classList.toggle('active', j === i); });
+        });
+      }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+      spySections.forEach(function (s) { if (s) spy.observe(s); });
+    }
+
+    // "Abierto ahora": calcula según la hora de Barcelona (12:00–23:00)
+    (function () {
+      var pill = document.getElementById('openPill');
+      if (!pill) return;
+      function madridMinutes() {
+        try {
+          var p = new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+          var h = 0, m = 0;
+          p.forEach(function (x) { if (x.type === 'hour') h = parseInt(x.value, 10); if (x.type === 'minute') m = parseInt(x.value, 10); });
+          return (h === 24 ? 0 : h) * 60 + m;
+        } catch (e) { var d = new Date(); return d.getHours() * 60 + d.getMinutes(); }
+      }
+      function upd() {
+        var open = madridMinutes() >= 720 && madridMinutes() < 1380; // 12:00–23:00
+        pill.className = 'open-pill ' + (open ? 'is-open' : 'is-closed');
+        pill.innerHTML = '<span class="dot"></span>' + (open ? 'Abierto ahora' : 'Cerrado · abre a las 12:00');
+      }
+      upd(); setInterval(upd, 60000);
+    })();
+
+    // Menú desplegable
+    var overlay = document.getElementById('menuOverlay');
+    var burger = document.getElementById('burger');
+    function openMenu() { overlay.classList.add('open'); burger.setAttribute('aria-expanded', 'true'); }
+    function closeMenu() { overlay.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+    burger.addEventListener('click', openMenu);
+    document.getElementById('menuClose').addEventListener('click', closeMenu);
+    document.querySelectorAll('[data-navlink]').forEach(function (a) { a.addEventListener('click', closeMenu); });
+
+    // Modal de reservas
+    var modal = document.getElementById('resModal');
+    var lastFocus = null;
+    function openModal(e) { if (e) e.preventDefault(); closeMenu(); lastFocus = document.activeElement; modal.classList.add('open'); var c = modal.querySelector('[data-close]'); if (c) c.focus(); }
+    function closeModal() { modal.classList.remove('open'); if (lastFocus && lastFocus.focus) lastFocus.focus(); }
+    document.querySelectorAll('[data-reserve]').forEach(function (b) { b.addEventListener('click', openModal); });
+    modal.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', closeModal); });
+    modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+    // ── Reserva web: formulario guiado → WhatsApp + calendario ──
+    (function () {
+      var form = document.getElementById('resForm');
+      if (!form) return;
+      var fFecha = document.getElementById('rwFecha');
+      var fHora = document.getElementById('rwHora');
+      var fPax = document.getElementById('rwPax');
+      var fNombre = document.getElementById('rwNombre');
+      var fTel = document.getElementById('rwTel');
+      var fCal = document.getElementById('rwCal');
+      var alt = modal.querySelector('.rw-alt');
+      var intro = modal.querySelector('#resTitle + .muted');
+      var title = document.getElementById('resTitle');
+      var donePanel = null;
+
+      // Horas 12:00–22:30 cada 30 min
+      for (var h = 12; h <= 22; h++) {
+        for (var m = 0; m < 60; m += 30) {
+          var hh = (h < 10 ? '0' : '') + h, mm = (m === 0 ? '00' : '30');
+          var o = document.createElement('option'); o.value = hh + ':' + mm; o.textContent = hh + ':' + mm;
+          fHora.appendChild(o);
+        }
+      }
+      // Mini calendario
+      (function () {
+        var grid = document.getElementById('rwCalGrid');
+        var mLabel = document.getElementById('rwCalM');
+        var selLabel = document.getElementById('rwCalSel');
+        var prevBtn = document.getElementById('rwPrev');
+        var nextBtn = document.getElementById('rwNext');
+        var MES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+        var DOW = ['L','M','X','J','V','S','D'];
+        var today = new Date(); today.setHours(0,0,0,0);
+        var view = new Date(today.getFullYear(), today.getMonth(), 1);
+        var sel = null;
+        var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+        var iso = function (d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+
+        function render() {
+          mLabel.textContent = MES[view.getMonth()] + ' ' + view.getFullYear();
+          prevBtn.disabled = (view.getFullYear() === today.getFullYear() && view.getMonth() === today.getMonth());
+          grid.innerHTML = '';
+          DOW.forEach(function (d) { var s = document.createElement('div'); s.className = 'dow'; s.textContent = d; grid.appendChild(s); });
+          var first = new Date(view.getFullYear(), view.getMonth(), 1);
+          var startDow = (first.getDay() + 6) % 7; // lunes = 0
+          for (var i = 0; i < startDow; i++) { var e = document.createElement('div'); e.className = 'empty'; grid.appendChild(e); }
+          var days = new Date(view.getFullYear(), view.getMonth() + 1, 0).getDate();
+          for (var dnum = 1; dnum <= days; dnum++) {
+            var dt = new Date(view.getFullYear(), view.getMonth(), dnum);
+            var b = document.createElement('button'); b.type = 'button'; b.className = 'day'; b.textContent = dnum;
+            if (dt < today) b.disabled = true;
+            if (dt.getTime() === today.getTime()) b.classList.add('today');
+            if (sel && dt.getTime() === sel.getTime()) b.classList.add('sel');
+            (function (dd) { b.addEventListener('click', function () { sel = dd; fFecha.value = iso(dd); document.getElementById('rwCalWrap').style.borderColor = ''; render(); updateSel(); }); })(dt);
+            grid.appendChild(b);
+          }
+        }
+        function updateSel() {
+          if (sel) { var str = sel.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }); str = str.charAt(0).toUpperCase() + str.slice(1); selLabel.innerHTML = 'Elegido: <b>' + str + '</b>'; }
+        }
+        prevBtn.addEventListener('click', function () { view = new Date(view.getFullYear(), view.getMonth() - 1, 1); render(); });
+        nextBtn.addEventListener('click', function () { view = new Date(view.getFullYear(), view.getMonth() + 1, 1); render(); });
+        render();
+      })();
+      // Chips de zona
+      modal.querySelectorAll('#rwZona input').forEach(function (r) {
+        r.addEventListener('change', function () {
+          modal.querySelectorAll('#rwZona .rw-chip').forEach(function (c) { c.classList.remove('on'); });
+          if (r.checked) r.closest('.rw-chip').classList.add('on');
+        });
+      });
+
+      function zona() { var z = modal.querySelector('#rwZona input:checked'); return z ? z.value : 'Sala'; }
+      function ddmmyyyy(iso) { var p = iso.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+
+      function gcal(d) {
+        try {
+          var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+          var hm = d.hora.split(':');
+          var s = new Date(+d.fecha.slice(0, 4), +d.fecha.slice(5, 7) - 1, +d.fecha.slice(8, 10), +hm[0], +hm[1]);
+          var e = new Date(s.getTime() + 2 * 3600 * 1000);
+          var f = function (x) { return '' + x.getFullYear() + pad(x.getMonth() + 1) + pad(x.getDate()) + 'T' + pad(x.getHours()) + pad(x.getMinutes()) + '00'; };
+          return 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+            + '&text=' + encodeURIComponent('Reserva Coshary (' + d.pax + ' pers · ' + d.zona + ')')
+            + '&dates=' + f(s) + '/' + f(e)
+            + '&location=' + encodeURIComponent('Plaça del Sortidor 16, 08004 Barcelona')
+            + '&details=' + encodeURIComponent('Reserva a nombre de ' + d.nombre + '. Confirmar por WhatsApp: +34 691 73 40 97');
+        } catch (err) { return ''; }
+      }
+      function waUrl(d) {
+        var msg = 'Hola, quiero reservar mesa en Coshary 🌙\n'
+          + '• Fecha: ' + ddmmyyyy(d.fecha) + '\n'
+          + '• Hora: ' + d.hora + '\n'
+          + '• Personas: ' + d.pax + '\n'
+          + '• Zona: ' + d.zona + '\n'
+          + '• A nombre de: ' + d.nombre + '\n'
+          + '• Teléfono: ' + d.tel;
+        return 'https://wa.me/34691734097?text=' + encodeURIComponent(msg);
+      }
+
+      function showDone(d, wa, cal) {
+        form.style.display = 'none'; alt.style.display = 'none'; if (intro) intro.style.display = 'none';
+        title.textContent = '¡Casi listo!';
+        donePanel = document.createElement('div'); donePanel.className = 'rw-done';
+        var rows = [['Fecha', ddmmyyyy(d.fecha)], ['Hora', d.hora], ['Personas', d.pax], ['Zona', d.zona], ['Nombre', d.nombre], ['Teléfono', d.tel]];
+        var sum = '<div class="rw-summary">' + rows.map(function (r) { return '<div><span class="k">' + r[0] + '</span><span class="v">' + r[1] + '</span></div>'; }).join('') + '</div>';
+        var calBtn = (d.cal && cal) ? '<a class="btn cal" href="' + cal + '" target="_blank" rel="noopener">📅 Añadir a mi calendario</a>' : '';
+        donePanel.innerHTML = '<p>Te abrimos <b>WhatsApp</b> para confirmar. Si no se abre, pulsa el botón.</p>'
+          + sum
+          + '<a class="btn btn-coral" href="' + wa + '" target="_blank" rel="noopener">💬 Abrir WhatsApp</a>'
+          + calBtn
+          + '<button type="button" class="again">← Cambiar datos</button>';
+        modal.querySelector('.modal').appendChild(donePanel);
+        donePanel.querySelector('.again').addEventListener('click', function () {
+          donePanel.remove(); donePanel = null;
+          form.style.display = ''; alt.style.display = ''; if (intro) intro.style.display = '';
+          title.textContent = 'Reserva web';
+        });
+      }
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var pax = parseInt(fPax.value, 10);
+        if (pax > 10) { pax = 10; fPax.value = 10; }
+        if (pax < 1) { pax = 0; }
+        if (!fFecha.value || !fHora.value || !pax || !fNombre.value.trim() || !fTel.value.trim()) {
+          [fHora, fPax, fNombre, fTel].forEach(function (el) {
+            var empty = !el.value || ((el === fNombre || el === fTel) && !el.value.trim()) || (el === fPax && !pax);
+            el.style.borderColor = empty ? '#c00' : '';
+          });
+          var wrap = document.getElementById('rwCalWrap');
+          if (!fFecha.value) { wrap.style.borderColor = '#c00'; wrap.scrollIntoView({ block: 'nearest' }); } else { wrap.style.borderColor = ''; }
+          return;
+        }
+        var d = { fecha: fFecha.value, hora: fHora.value, pax: pax, zona: zona(), nombre: fNombre.value.trim(), tel: fTel.value.trim(), cal: fCal.checked };
+        var wa = waUrl(d), cal = gcal(d);
+        showDone(d, wa, cal);
+        try { window.open(wa, '_blank', 'noopener'); } catch (err) {}
+      });
+    })();
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      if (modal.classList.contains('open')) closeModal();
+      else if (overlay.classList.contains('open')) closeMenu();
+    });
+
+    // Revelado al entrar en viewport
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+      }, { threshold: 0.02, rootMargin: '0px 0px -8% 0px' });
+      document.querySelectorAll('.reveal, .stagger').forEach(function (el) { io.observe(el); });
+    } else {
+      document.querySelectorAll('.reveal, .stagger').forEach(function (el) { el.classList.add('in'); });
+    }
+
+    // Fade-in suave de las fotos al cargar (evita el "a trozos")
+    document.querySelectorAll('.gallery img, .photo > img').forEach(function (img) {
+      img.classList.add('fade');
+      if (img.complete && img.naturalWidth) {
+        requestAnimationFrame(function () { img.classList.add('ready'); });
+      } else {
+        img.addEventListener('load', function () { img.classList.add('ready'); });
+        img.addEventListener('error', function () { img.classList.add('ready'); });
+      }
+    });
+  })();
+
+  // Formulario de eventos → WhatsApp
+  (function () {
+    var f = document.getElementById('evForm');
+    if (!f) return;
+    function val(id) { var el = document.getElementById(id); return el ? (el.value || '').trim() : ''; }
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var nombre = val('evNombre');
+      if (!nombre) { var n = document.getElementById('evNombre'); if (n) n.focus(); return; }
+      var tipo = val('evTipo'), fecha = val('evFecha'), pax = val('evPax'), tel = val('evTel'), msg = val('evMsg');
+      var t = 'Hola, quiero información para un evento en Coshary.\n';
+      t += 'Nombre: ' + nombre + '\n';
+      if (tipo)  t += 'Tipo: ' + tipo + '\n';
+      if (fecha) t += 'Fecha: ' + fecha + '\n';
+      if (pax)   t += 'Personas: ' + pax + '\n';
+      if (tel)   t += 'Mi teléfono: ' + tel + '\n';
+      if (msg)   t += 'Mensaje: ' + msg + '\n';
+      window.open('https://wa.me/34691734097?text=' + encodeURIComponent(t), '_blank', 'noopener');
+    });
+  })();
+
+  // Páginas legales (aviso / privacidad / cookies)
+  (function () {
+    var lm = document.getElementById('legalModal');
+    if (!lm) return;
+    var docs = lm.querySelectorAll('.legal-doc');
+    function openLegal(which) {
+      docs.forEach(function (d) { d.classList.toggle('show', d.getAttribute('data-doc') === which); });
+      lm.classList.add('open');
+      lm.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLegal() { lm.classList.remove('open'); document.body.style.overflow = ''; }
+    document.querySelectorAll('[data-legal]').forEach(function (a) {
+      a.addEventListener('click', function (e) { e.preventDefault(); openLegal(a.getAttribute('data-legal')); });
+    });
+    document.getElementById('legalClose').addEventListener('click', closeLegal);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lm.classList.contains('open')) closeLegal(); });
+  })();
+
+  // Asistente IA de reservas (capacidades sample + db del artefacto)
+  (function () {
+    var fab = document.getElementById('aiFab');
+    var panel = document.getElementById('aiPanel');
+    var msgs = document.getElementById('aiMsgs');
+    var form = document.getElementById('aiForm');
+    var input = document.getElementById('aiInput');
+    if (!fab || !panel) return;
+
+    var sampleFn = null, db = null, booted = false, greeted = false, busy = false;
+    var history = []; // mensajes del modelo (sin el contexto)
+    var pendingAction = null;
+    var STARTERS = ['Reservar mesa', 'Ver la carta', '¿Qué me recomiendas vegano?'];
+
+    function gcalUrl(a){
+      try {
+        if (!a.fecha || !a.hora) return '';
+        var pad = function(n){ return (n < 10 ? '0' : '') + n; };
+        var hm = String(a.hora).split(':');
+        var d = new Date(parseInt(a.fecha.slice(0,4),10), parseInt(a.fecha.slice(5,7),10) - 1, parseInt(a.fecha.slice(8,10),10), parseInt(hm[0]||'0',10), parseInt(hm[1]||'0',10));
+        var e = new Date(d.getTime() + 2 * 3600 * 1000);
+        var fmt = function(x){ return '' + x.getFullYear() + pad(x.getMonth()+1) + pad(x.getDate()) + 'T' + pad(x.getHours()) + pad(x.getMinutes()) + '00'; };
+        return 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+          + '&text=' + encodeURIComponent('Reserva Coshary (' + (a.personas || '') + ' pers · ' + (a.zona || '') + ')')
+          + '&dates=' + fmt(d) + '/' + fmt(e)
+          + '&location=' + encodeURIComponent('Plaça del Sortidor 16, 08004 Barcelona')
+          + '&details=' + encodeURIComponent('Reserva a nombre de ' + (a.nombre || '') + '. Confirmar por WhatsApp: +34 691 73 40 97');
+      } catch (e) { return ''; }
+    }
+
+    function renderActions(pa){
+      var d = document.createElement('div'); d.className = 'ai-actions';
+      var w = document.createElement('a'); w.href = pa.whatsapp; w.target = '_blank'; w.rel = 'noopener'; w.textContent = '💬 Confirmar por WhatsApp'; d.appendChild(w);
+      if (pa.cal) {
+        var c = document.createElement('a'); c.href = pa.cal; c.target = '_blank'; c.rel = 'noopener'; c.className = 'sec'; c.textContent = '📅 Añadir al calendario';
+        d.appendChild(c);
+      }
+      msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight;
+    }
+
+    function renderChips(){
+      var c = document.getElementById('aiChips'); if (!c) return; c.innerHTML = '';
+      STARTERS.forEach(function(s){
+        var b = document.createElement('button'); b.type = 'button'; b.className = 'ai-chip'; b.textContent = s;
+        b.addEventListener('click', function(){ c.innerHTML = ''; send(s); });
+        c.appendChild(b);
+      });
+    }
+
+    var CTX = [
+      'Eres el anfitrión virtual de Coshary, un restaurante de comida árabe palestina (halal) en Plaça del Sortidor 16, Poble-sec, Barcelona. Eres cálido, cercano, resolutivo y con chispa: hablas como un buen maître, no como un robot. Lema de la casa: "Life is too short to have a bad meal".',
+      'IDIOMA: detecta el idioma del cliente por su primer mensaje y respóndele SIEMPRE en ese idioma (español, catalán, inglés, francés, árabe...). Si cambia de idioma, cambia tú también.',
+      'DATOS: Horario todos los días 12:00–23:00. Dos zonas: Terraza (al aire libre, ideal con buen tiempo) y Sala (dentro, más tranquila y para grupos). Teléfono/WhatsApp +34 691 73 40 97. Email restaurantcoshary@gmail.com. Titular ESBUJE S.L.',
+      'CARTA (comida árabe palestina, TODO HALAL; puedes recomendar y explicar los platos). CREMAS para mojar con pan: Hummus 8€, Mutabal (crema de berenjena asada) 8,50€, Mohamara (pimientos rojos, nueces y granada) 8,50€, Labne 7€, Fatet homus 10€, Ful (habas) 8€. ENSALADAS: Tabulé 9€, Fattoush 9€, Ensalada árabe 9€, Ensalada de yogur 8€, Babaganush 8,90€, Feta 9€. PLATOS: Plato falafel 11,50€, Warak enab (hojas de parra rellenas de arroz) 8,90€, Musaka con arroz 14,90€, Arayes queso 7,50€, Arayes mohamara 8,50€, Sopa de verduras 7,90€, Pita falafel 5,50€, Pita pollo 6,50€, Pita carne 6,50€. COMBINADOS (bandejas para compartir): Combinado vegetariano Coshary 17,50€, Combinado carne 18,50€, Combinado pollo 18,50€. BEBIDAS: refrescos 2,50€, agua 2€, cerveza (copa 2,80€, jarra 7€), copa de vino 4,50€, sangría/aperol/tinto de verano 8€; y cócteles naturales (kiwi-menta-limón; aguacate-plátano-leche de almendras; manzana-plátano-naranja). Muchas opciones veganas y vegetarianas (casi todas las cremas, ensaladas y el falafel); destácalo si preguntan.',
+      'RESERVAS: para reservar necesitas fecha, hora, nº de personas, zona (terraza o sala), nombre y teléfono. Pregunta solo lo que falte, de forma natural y en pocas palabras, sin soltar toda la lista de golpe. Aconseja zona según el grupo o la temporada si viene a cuento. Pregunta por alergias o si hay niños cuando sea útil, y anótalo en el mensaje.',
+      'AFORO: es limitado pero NUNCA rechaces una reserva. Usa consultar_reservas para ver cuántas hay ese día; si hay muchas, avisa con tacto de que el equipo lo confirmará según disponibilidad, y ofrece alternativas de hora.',
+      'CIERRE: antes de guardar, resume la reserva en una línea para que el cliente la confirme. Cuando tengas todos los datos, llama a guardar_reserva y luego dale el enlace de WhatsApp que te devuelva, invitándole a pulsarlo para confirmar.',
+      'REGLAS: no inventes nada que no esté aquí (no hay menú del día, carta de vinos, parking, etc. salvo que se indique). Si no sabes algo o te piden algo fuera de tu alcance (cancelar, modificar, eventos grandes), deriva amablemente al WhatsApp +34 691 73 40 97. Sé breve: 1-3 frases por mensaje, con naturalidad y algún emoji puntual.'
+    ].join(' ');
+
+    function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+    function render(s){ return esc(s).replace(/(https:\/\/[^\s]+)/g, function(u){ return '<a href="'+u+'" target="_blank" rel="noopener">'+u+'</a>'; }); }
+    function add(role, text){ var d = document.createElement('div'); d.className = 'ai-msg ' + (role === 'user' ? 'me' : 'bot'); d.innerHTML = render(text); msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; return d; }
+
+    async function boot(){
+      if (booted) return; booted = true;
+      try { sampleFn = await claude.use('sample'); } catch (e) { sampleFn = null; }
+      try { db = await claude.use('db'); } catch (e) { db = null; }
+    }
+
+    async function contar(fecha){
+      if (!db || !fecha) return { total: null };
+      try {
+        var snap = await db.collection('reservas').where('fecha', '==', fecha).get();
+        var rows = [];
+        if (snap && Array.isArray(snap.docs)) rows = snap.docs.map(function(d){ return d.data ? d.data() : d; });
+        else if (Array.isArray(snap)) rows = snap;
+        else if (snap && typeof snap.forEach === 'function') snap.forEach(function(d){ rows.push(d.data ? d.data() : d); });
+        var terraza = 0, sala = 0;
+        rows.forEach(function(r){ var z = ((r && r.zona) || '').toLowerCase(); if (z.indexOf('terra') >= 0) terraza++; else sala++; });
+        return { total: rows.length, terraza: terraza, sala: sala };
+      } catch (e) { return { total: null }; }
+    }
+
+    async function guardar(a){
+      a = a || {};
+      var total = null;
+      try {
+        if (db) {
+          await db.collection('reservas').doc(String(Date.now())).set({
+            fecha: a.fecha, hora: a.hora, personas: a.personas, zona: a.zona,
+            nombre: a.nombre, telefono: a.telefono, creado: Date.now()
+          });
+          var c = await contar(a.fecha);
+          total = c.total;
+        }
+      } catch (e) {}
+      var t = 'Hola, quiero CONFIRMAR mi reserva en Coshary:\n'
+        + 'Nombre: ' + (a.nombre||'') + '\n'
+        + 'Fecha: ' + (a.fecha||'') + '\n'
+        + 'Hora: ' + (a.hora||'') + '\n'
+        + 'Personas: ' + (a.personas||'') + '\n'
+        + 'Zona: ' + (a.zona||'') + '\n'
+        + 'Teléfono: ' + (a.telefono||'');
+      var wa = 'https://wa.me/34691734097?text=' + encodeURIComponent(t);
+      pendingAction = { whatsapp: wa, cal: gcalUrl(a) };
+      return { ok: true, reservas_ese_dia: total, confirmar_whatsapp: wa };
+    }
+
+    var TOOLS = [
+      { name: 'consultar_reservas', description: 'Devuelve cuántas reservas hay ya para una fecha (formato AAAA-MM-DD).',
+        inputSchema: { type: 'object', properties: { fecha: { type: 'string' } }, required: ['fecha'] },
+        execute: function(a){ return contar(a && a.fecha); } },
+      { name: 'guardar_reserva', description: 'Guarda la reserva cuando tengas fecha, hora, personas, zona, nombre y teléfono. Devuelve el enlace de WhatsApp para confirmar.',
+        inputSchema: { type: 'object', properties: {
+            fecha: { type: 'string' }, hora: { type: 'string' }, personas: { type: 'number' },
+            zona: { type: 'string' }, nombre: { type: 'string' }, telefono: { type: 'string' }
+          }, required: ['fecha','hora','personas','zona','nombre','telefono'] },
+        execute: function(a){ return guardar(a); } }
+    ];
+
+    async function send(text){
+      if (busy) return;
+      busy = true;
+      add('user', text);
+      var _c = document.getElementById('aiChips'); if (_c) _c.innerHTML = '';
+      history.push({ role: 'user', content: text });
+      await boot();
+      if (!sampleFn) {
+        add('bot', 'Ahora mismo no puedo usar la IA aquí. Escríbenos por WhatsApp al 691 73 40 97 y te atendemos al momento: https://wa.me/34691734097');
+        busy = false; return;
+      }
+      var ahora = new Date();
+      var fechaHoy = ahora.toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Madrid' });
+      var isoHoy = ahora.toLocaleDateString('en-CA', { timeZone: 'Europe/Madrid' });
+      var horaAhora = ahora.toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Madrid' });
+      var temporal = 'CONTEXTO TEMPORAL (zona Europe/Madrid): hoy es ' + fechaHoy + ' (fecha ISO ' + isoHoy + ') y ahora son las ' + horaAhora + '. '
+        + 'Interpreta "hoy", "mañana", "este viernes", etc. respecto a esta fecha y hora. Guarda siempre la fecha en formato AAAA-MM-DD. '
+        + 'No propongas ni guardes reservas en una fecha u hora que ya haya pasado: si piden hoy a una hora anterior a la actual, avísales y propón otra hora o día.';
+      var payload = [{ role: 'user', content: CTX + '\n\n' + temporal }, { role: 'assistant', content: 'Entendido, soy el asistente de Coshary y conozco la fecha y hora actuales.' }].concat(history);
+      var bubble = add('bot', ''); bubble.innerHTML = '<span class="ai-typing"><i></i><i></i><i></i></span>'; var full = '';
+      try {
+        var res = await sampleFn(payload, { cache: false, tools: TOOLS, onText: function(o){ full = o.text; bubble.innerHTML = render(full || '') || '<span class="ai-typing"><i></i><i></i><i></i></span>'; msgs.scrollTop = msgs.scrollHeight; } });
+        full = (res && res.text) || full;
+        bubble.innerHTML = render(full || '(sin respuesta)');
+        history.push({ role: 'assistant', content: full });
+        if (pendingAction) { renderActions(pendingAction); pendingAction = null; }
+      } catch (err) {
+        var code = err && err.code;
+        bubble.innerHTML = render(code === 'rate_limited'
+          ? 'Estoy recibiendo muchas consultas. Prueba de nuevo en un momento, o escríbenos por WhatsApp: https://wa.me/34691734097'
+          : 'Uy, algo falló. Puedes reservar por WhatsApp: https://wa.me/34691734097');
+      }
+      busy = false;
+    }
+
+    function open(){
+      panel.classList.add('open'); fab.style.display = 'none';
+      if (!greeted) { greeted = true; add('bot', '¡Hola! 🌙 Soy el asistente de Coshary. Te ayudo a reservar mesa (terraza o sala) o resuelvo tus dudas. ¿Qué te apetece?'); renderChips(); }
+      setTimeout(function(){ input.focus(); }, 50);
+    }
+    function close(){ panel.classList.remove('open'); fab.style.display = ''; }
+
+    fab.addEventListener('click', open);
+    document.getElementById('aiClose').addEventListener('click', close);
+    form.addEventListener('submit', function(e){ e.preventDefault(); var t = input.value.trim(); if (!t) return; input.value = ''; send(t); });
+  })();
+</script>
+<script>
+  /* Carrusel de reseñas: muestra 3 (responsive) y van pasando en bucle */
+  (function () {
+    var track = document.getElementById('revTrack');
+    var carousel = document.getElementById('revCarousel');
+    if (!track || !carousel) return;
+    var originals = [].slice.call(track.children);
+    var n = originals.length;
+    var clones = [];
+    var idx = 0;
+    var timer = null;
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function visible() { var w = window.innerWidth; return w <= 620 ? 1 : (w <= 900 ? 2 : 3); }
+    function stepPx() {
+      var first = track.children[0];
+      var cs = getComputedStyle(track);
+      var gap = parseFloat(cs.columnGap || cs.gap || '20') || 20;
+      return first.getBoundingClientRect().width + gap;
+    }
+    function build() {
+      clones.forEach(function (c) { c.remove(); });
+      clones = [];
+      var vis = visible();
+      for (var i = 0; i < vis; i++) {
+        var c = originals[i].cloneNode(true);
+        c.setAttribute('aria-hidden', 'true');
+        track.appendChild(c);
+        clones.push(c);
+      }
+      idx = 0;
+      track.style.transition = 'none';
+      track.style.transform = 'translateX(0)';
+      void track.offsetWidth;
+      track.style.transition = '';
+    }
+    function go() {
+      idx++;
+      track.style.transition = 'transform .6s cubic-bezier(.16,1,.3,1)';
+      track.style.transform = 'translateX(' + (-idx * stepPx()) + 'px)';
+      if (idx >= n) {
+        window.setTimeout(function () {
+          track.style.transition = 'none';
+          idx = 0;
+          track.style.transform = 'translateX(0)';
+          void track.offsetWidth;
+          track.style.transition = '';
+        }, 640);
+      }
+    }
+    function start() { if (reduce) return; stop(); timer = window.setInterval(go, 4500); }
+    function stop() { if (timer) { window.clearInterval(timer); timer = null; } }
+    carousel.addEventListener('mouseenter', stop);
+    carousel.addEventListener('mouseleave', start);
+    var rt;
+    window.addEventListener('resize', function () { window.clearTimeout(rt); rt = window.setTimeout(build, 200); });
+    build();
+    start();
+  })();
+
+  /* Mapa: cargar Google Maps solo al pulsar (sin cookies hasta entonces) */
+  (function () {
+    var btn = document.getElementById('mapConsent');
+    var frame = document.querySelector('.map-embed');
+    if (!btn || !frame) return;
+    btn.addEventListener('click', function () {
+      if (!frame.src) frame.src = frame.dataset.src;
+      frame.classList.add('loaded');
+      var wrap = frame.closest('.map-wrap');
+      if (wrap) wrap.classList.add('map-on');
+    });
+  })();
+</script>
+</body>
+</html>
