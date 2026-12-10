@@ -27,6 +27,7 @@
 <meta name="twitter:image" content="https://coshary.com/logo/coshary-og.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="image" href="img/fachada.webp" fetchpriority="high" />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <!-- Datos estructurados para Google (ficha de restaurante) -->
 <script type="application/ld+json">
@@ -166,8 +167,6 @@
   }
   .hero-bg {
     position: absolute; inset: 0; z-index: 0;
-    /* Marcador de FOTO: sustituir por una foto real del local.
-       background: url('img/hero.jpg') center/cover; */
     background:
       radial-gradient(90% 70% at 70% 20%, rgba(222,97,68,0.45), transparent 60%),
       radial-gradient(120% 90% at 20% 90%, rgba(110,43,36,0.9), transparent 70%),
@@ -365,7 +364,7 @@
   .hero-bg {
     background:
       linear-gradient(180deg, rgba(0,0,0,0.30) 0%, rgba(0,0,0,0.42) 45%, rgba(0,0,0,0.78) 100%),
-      url('img/fachada.jpg') center 38%/cover no-repeat;
+      url('img/fachada.webp') center 38%/cover no-repeat;
     filter: grayscale(1) contrast(1.04);
   }
   .hero-bg::after {
@@ -877,7 +876,7 @@
 <section class="block welcome" id="plato">
   <div class="wrap">
     <div class="photo has-img bw reveal from-left">
-      <img src="img/interior.jpg" alt="Interior de Coshary: comedor con plantas colgantes y luces cálidas" loading="lazy" width="1300" height="975" />
+      <img src="img/interior.webp" alt="Interior de Coshary: comedor con plantas colgantes y luces cálidas" loading="lazy" decoding="async" width="825" height="1100" />
     </div>
     <div class="reveal from-right">
       <span class="eyebrow" style="color:var(--coral-dk);">Bienvenidos a Coshary</span>
@@ -946,31 +945,31 @@
     </div>
     <div class="gallery stagger">
       <figure class="g-wide">
-        <img src="img/plato-combo.jpg" alt="Combinado Coshary: hummus, mutabal, mohamara, falafel, warak enab y ensalada" loading="lazy" />
+        <img src="img/plato-combo.webp" alt="Combinado Coshary: hummus, mutabal, mohamara, falafel, warak enab y ensalada" loading="lazy" />
         <figcaption class="g-cap">Combinado Coshary</figcaption>
       </figure>
       <figure class="g-tall">
-        <img src="img/falafel-plato.jpg" alt="Plato de falafel con tahini, hummus con aceitunas y ensalada fresca en Coshary" loading="lazy" />
+        <img src="img/falafel-plato.webp" alt="Plato de falafel con tahini, hummus con aceitunas y ensalada fresca en Coshary" loading="lazy" />
         <figcaption class="g-cap">Falafel del día</figcaption>
       </figure>
       <figure class="g-tall">
-        <img src="img/celebracion.jpg" alt="Grupo celebrando un cumpleaños alrededor de la mesa en Coshary" loading="lazy" />
+        <img src="img/celebracion.webp" alt="Grupo celebrando un cumpleaños alrededor de la mesa en Coshary" loading="lazy" />
         <figcaption class="g-cap">Celebraciones</figcaption>
       </figure>
       <figure class="g-tall g-bw">
-        <img src="img/amigos.jpg" alt="Grupo de amigos compartiendo mezze en Coshary" loading="lazy" />
+        <img src="img/amigos.webp" alt="Grupo de amigos compartiendo mezze en Coshary" loading="lazy" />
         <figcaption class="g-cap">Entre amigos</figcaption>
       </figure>
       <figure class="g-tall g-bw">
-        <img src="img/familia.jpg" alt="Familia disfrutando de una comida árabe palestina en Coshary" loading="lazy" />
+        <img src="img/familia.webp" alt="Familia disfrutando de una comida árabe palestina en Coshary" loading="lazy" />
         <figcaption class="g-cap">Como en casa</figcaption>
       </figure>
       <figure class="g-sq">
-        <img src="img/pareja.jpg" alt="Pareja disfrutando de dos platos de mezze con pan y bebidas en Coshary" loading="lazy" />
+        <img src="img/pareja.webp" alt="Pareja disfrutando de dos platos de mezze con pan y bebidas en Coshary" loading="lazy" />
         <figcaption class="g-cap">Clientes felices</figcaption>
       </figure>
       <figure class="g-sq">
-        <img src="img/plato-mezze.jpg" alt="Plato de mezze con hummus, labne, falafel y pan recién hecho" loading="lazy" />
+        <img src="img/plato-mezze.webp" alt="Plato de mezze con hummus, labne, falafel y pan recién hecho" loading="lazy" />
         <figcaption class="g-cap">Recién hecho</figcaption>
       </figure>
     </div>
