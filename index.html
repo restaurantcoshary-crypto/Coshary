@@ -876,7 +876,7 @@
 <section class="block welcome" id="plato">
   <div class="wrap">
     <div class="photo has-img bw reveal from-left">
-      <img src="img/interior.webp" alt="Interior de Coshary: comedor con plantas colgantes y luces cálidas" loading="lazy" decoding="async" width="825" height="1100" />
+      <img src="img/interior.webp" alt="Interior de Coshary: comedor con plantas colgantes y luces cálidas" decoding="async" width="825" height="1100" />
     </div>
     <div class="reveal from-right">
       <span class="eyebrow" style="color:var(--coral-dk);">Bienvenidos a Coshary</span>
@@ -945,31 +945,31 @@
     </div>
     <div class="gallery stagger">
       <figure class="g-wide">
-        <img src="img/plato-combo.webp" alt="Combinado Coshary: hummus, mutabal, mohamara, falafel, warak enab y ensalada" loading="lazy" decoding="async" />
+        <img src="img/plato-combo.webp" alt="Combinado Coshary: hummus, mutabal, mohamara, falafel, warak enab y ensalada" decoding="async" />
         <figcaption class="g-cap">Combinado Coshary</figcaption>
       </figure>
       <figure class="g-tall">
-        <img src="img/falafel-plato.webp" alt="Plato de falafel con tahini, hummus con aceitunas y ensalada fresca en Coshary" loading="lazy" decoding="async" />
+        <img src="img/falafel-plato.webp" alt="Plato de falafel con tahini, hummus con aceitunas y ensalada fresca en Coshary" decoding="async" />
         <figcaption class="g-cap">Falafel del día</figcaption>
       </figure>
       <figure class="g-tall">
-        <img src="img/celebracion.webp" alt="Grupo celebrando un cumpleaños alrededor de la mesa en Coshary" loading="lazy" decoding="async" />
+        <img src="img/celebracion.webp" alt="Grupo celebrando un cumpleaños alrededor de la mesa en Coshary" decoding="async" />
         <figcaption class="g-cap">Celebraciones</figcaption>
       </figure>
       <figure class="g-tall g-bw">
-        <img src="img/amigos.webp" alt="Grupo de amigos compartiendo mezze en Coshary" loading="lazy" decoding="async" />
+        <img src="img/amigos.webp" alt="Grupo de amigos compartiendo mezze en Coshary" decoding="async" />
         <figcaption class="g-cap">Entre amigos</figcaption>
       </figure>
       <figure class="g-tall g-bw">
-        <img src="img/familia.webp" alt="Familia disfrutando de una comida árabe palestina en Coshary" loading="lazy" decoding="async" />
+        <img src="img/familia.webp" alt="Familia disfrutando de una comida árabe palestina en Coshary" decoding="async" />
         <figcaption class="g-cap">Como en casa</figcaption>
       </figure>
       <figure class="g-sq">
-        <img src="img/pareja.webp" alt="Pareja disfrutando de dos platos de mezze con pan y bebidas en Coshary" loading="lazy" decoding="async" />
+        <img src="img/pareja.webp" alt="Pareja disfrutando de dos platos de mezze con pan y bebidas en Coshary" decoding="async" />
         <figcaption class="g-cap">Clientes felices</figcaption>
       </figure>
       <figure class="g-sq">
-        <img src="img/plato-mezze.webp" alt="Plato de mezze con hummus, labne, falafel y pan recién hecho" loading="lazy" decoding="async" />
+        <img src="img/plato-mezze.webp" alt="Plato de mezze con hummus, labne, falafel y pan recién hecho" decoding="async" />
         <figcaption class="g-cap">Recién hecho</figcaption>
       </figure>
     </div>
@@ -1721,14 +1721,8 @@
     });
 
     // Revelado al entrar en viewport
-    if ('IntersectionObserver' in window) {
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
-      }, { threshold: 0.02, rootMargin: '0px 0px -8% 0px' });
-      document.querySelectorAll('.reveal, .stagger').forEach(function (el) { io.observe(el); });
-    } else {
-      document.querySelectorAll('.reveal, .stagger').forEach(function (el) { el.classList.add('in'); });
-    }
+    // Sin animación de aparición al hacer scroll: todo visible desde el inicio
+    document.querySelectorAll('.reveal, .stagger').forEach(function (el) { el.classList.add('in'); });
 
     // Fade-in suave de las fotos al cargar (evita el "a trozos")
     document.querySelectorAll('.gallery img, .photo > img').forEach(function (img) {
