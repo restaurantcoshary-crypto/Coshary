@@ -658,10 +658,6 @@
     position: relative; border-radius: 14px; overflow: hidden; min-height: 340px;
     border: 1px solid var(--line); box-shadow: 0 14px 40px rgba(0,0,0,.10); background: #efede9;
   }
-  .map-static { width: 100%; height: 100%; min-height: 340px; object-fit: cover; display: block; position: relative; z-index: 0; }
-  .map-pin { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 16px; height: 16px; border-radius: 50%; background: #111; box-shadow: 0 0 0 6px rgba(0,0,0,.10), 0 6px 14px rgba(0,0,0,.35); z-index: 2; }
-  .map-pin::after { content: ""; position: absolute; inset: -14px; border: 1px solid rgba(0,0,0,.35); border-radius: 50%; animation: ping 2.6s ease-out infinite; }
-  .map-credit { position: absolute; right: 10px; bottom: 9px; z-index: 2; font-size: 0.58rem; letter-spacing: .02em; color: #333; background: rgba(255,255,255,.8); padding: 2px 7px; border-radius: 6px; font-weight: 600; }
   .map-embed { width: 100%; height: 100%; min-height: 340px; border: 0; display: block; filter: grayscale(1) contrast(1.05); position: relative; z-index: 1; background: transparent; }
   /* Mapa estilizado de reserva (se ve si el embebido está bloqueado, p.ej. dentro del visor de Claude) */
   .map-fallback { position: absolute; inset: 0; z-index: 0; display: grid; place-items: center;
@@ -680,7 +676,6 @@
   .map-wrap .corner { position: absolute; right: 12px; top: 12px; z-index: 2; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; color: #111; background: rgba(255,255,255,.92); padding: 6px 10px; border-radius: 8px; text-decoration: none; font-weight: 700; box-shadow: 0 3px 10px rgba(0,0,0,.18); }
   .map-wrap .corner:hover { background: #fff; }
   /* Mapa: consentimiento antes de cargar Google Maps */
-  .map-embed:not(.loaded) { display: none; }
   .map-consent { position: absolute; inset: 0; z-index: 3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; border: 0; cursor: pointer; background: rgba(246,244,241,0.72); color: var(--ink); text-align: center; padding: 20px; font-family: var(--body); transition: background .2s ease; }
   .map-consent:hover { background: rgba(246,244,241,0.55); }
   .map-consent .mc-ico { font-size: 1.6rem; line-height: 1; }
@@ -1100,11 +1095,8 @@
   <div class="wrap">
     <div class="llegar-grid">
       <div class="map-wrap reveal from-left">
-        <img class="map-static" src="img/mapa.webp" width="760" height="477" decoding="async" alt="Mapa de la ubicación de Coshary en la Plaça del Sortidor 16, Poble-sec, Barcelona" />
-        <span class="map-pin" aria-hidden="true"></span>
-        <span class="map-credit" aria-hidden="true">© OpenStreetMap</span>
+        <iframe class="map-embed" src="https://www.openstreetmap.org/export/embed.html?bbox=2.15675%2C41.36949%2C2.16875%2C41.37549&amp;layer=mapnik&amp;marker=41.3724917%2C2.1627543" title="Mapa interactivo de Coshary en la Plaça del Sortidor 16, Poble-sec, Barcelona" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         <span class="map-label">Coshary · Plaça del Sortidor 16</span>
-        <a class="corner" href="https://www.google.com/maps/place/Coshary/@41.3724917,2.1601794,17z/data=!3m1!4b1!4m6!3m5!1s0x12a4a3001d3aaa87:0x193f3c42351afa1a!8m2!3d41.3724917!4d2.1627543!16s%2Fg%2F11z3nyln76" target="_blank" rel="noopener">Abrir en Maps ↗</a>
       </div>
       <div class="llegar-info reveal from-right">
         <span class="eyebrow">Cómo llegar</span>
@@ -1244,7 +1236,7 @@
       <h3>¿Usamos cookies?</h3>
       <p>Actualmente este sitio <b>no utiliza cookies propias ni de terceros de seguimiento o analítica</b>. No recopilamos tu actividad de navegación.</p>
       <h3>Servicios externos</h3>
-      <p>La web carga las tipografías a través de Google Fonts (Google Ireland Ltd.), que puede recibir tu dirección IP al servir las fuentes. No se instalan cookies por ello. El mapa de ubicación es una imagen estática de OpenStreetMap, por lo que no carga Google Maps ni instala cookies; solo si pulsas «Abrir en Maps» o «Cómo llegar» se abre Google Maps en una pestaña nueva, de forma voluntaria.</p>
+      <p>La web carga las tipografías a través de Google Fonts (Google Ireland Ltd.), que puede recibir tu dirección IP al servir las fuentes. No se instalan cookies por ello. El mapa de ubicación es un mapa interactivo de OpenStreetMap, por lo que no carga Google Maps ni instala cookies de Google; solo si pulsas «Cómo llegar» se abre Google Maps en una pestaña nueva, de forma voluntaria.</p>
       <h3>Cambios futuros</h3>
       <p>Si en el futuro se añaden herramientas de reservas (TheFork, Reserva con Google) o medición de visitas, actualizaremos esta política e informaremos del uso de cookies, solicitando tu consentimiento cuando sea necesario.</p>
       <p class="legal-updated">Última actualización: diciembre de 2026.</p>
