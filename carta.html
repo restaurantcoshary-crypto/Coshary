@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carta · Coshary</title>
+<meta name="description" content="Carta de Coshary — comida árabe palestina, 100% halal. Plaça del Sortidor 16, Poble-sec, Barcelona.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Mulish:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --paper:#faf7f1;
+  --paper-2:#f3eee3;
+  --ink:#14110d;
+  --soft:#6d6456;
+  --line:#e2dbcc;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:0;}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Mulish",system-ui,sans-serif;
+  font-size:17px;line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ---- Header (sticky) ---- */
+.top{
+  position:sticky;top:0;z-index:30;
+  background:rgba(250,247,241,.94);
+  backdrop-filter:saturate(1.1) blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.top-row{
+  max-width:720px;margin:0 auto;padding:14px 20px 10px;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+}
+.wordmark{
+  font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:26px;
+  letter-spacing:-.01em;line-height:1;
+}
+.wordmark small{display:block;font-family:"Mulish",sans-serif;font-weight:700;
+  font-size:8.5px;letter-spacing:.28em;color:var(--soft);margin-top:4px;}
+.langs{display:flex;gap:4px;}
+.langs button{
+  font:inherit;font-size:13px;font-weight:700;letter-spacing:.04em;
+  border:1px solid var(--line);background:transparent;color:var(--soft);
+  padding:6px 10px;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.langs button.on{background:var(--ink);color:var(--paper);border-color:var(--ink);}
+
+/* ---- Category chips (sticky, scrollable) ---- */
+.chips{
+  display:flex;gap:8px;overflow-x:auto;scroll-behavior:smooth;
+  max-width:720px;margin:0 auto;padding:4px 20px 14px;
+  -webkit-overflow-scrolling:touch;scrollbar-width:none;
+}
+.chips::-webkit-scrollbar{display:none;}
+.chips button{
+  flex:0 0 auto;font:inherit;font-size:14px;font-weight:600;
+  border:1px solid var(--ink);background:transparent;color:var(--ink);
+  padding:9px 16px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.18s;
+}
+.chips button.on{background:var(--ink);color:var(--paper);}
+
+/* ---- Sheet ---- */
+.sheet{max-width:720px;margin:0 auto;padding:26px 22px 40px;}
+@media(min-width:560px){.sheet{padding:34px 40px 60px;}}
+.intro{text-align:center;color:var(--soft);font-style:italic;
+  font-family:"Fraunces",serif;font-size:17px;margin:4px 0 6px;}
+.halal{display:inline-block;margin:10px auto 0;font-family:"Mulish";font-weight:700;
+  font-size:12px;letter-spacing:.12em;border:1px solid var(--ink);border-radius:999px;
+  padding:6px 12px;}
+.intro-wrap{text-align:center;margin-bottom:10px;}
+
+section{scroll-margin-top:122px;margin-top:30px;}
+.sec-head{text-align:center;margin:24px 0 14px;}
+.sec-title{font-family:"Fraunces",serif;font-style:italic;font-weight:500;
+  font-size:clamp(30px,8vw,40px);line-height:1;margin:0;}
+.sec-note{color:var(--soft);font-style:italic;font-family:"Fraunces",serif;
+  font-size:14.5px;margin:6px 0 0;}
+
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;
+  padding:20px 20px;box-shadow:0 14px 30px -24px rgba(0,0,0,.4);}
+.item{padding:14px 0;border-top:1px solid var(--line);}
+.item:first-child{padding-top:2px;border-top:none;}
+.line{display:flex;align-items:baseline;gap:.4rem;}
+.name{font-family:"Fraunces",serif;font-weight:600;font-size:19px;letter-spacing:-.005em;}
+.dots{flex:1;border-bottom:2px dotted var(--line);transform:translateY(-.26em);min-width:14px;}
+.price{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap;font-size:17px;}
+.price .alt{color:var(--soft);font-weight:600;font-size:14px;}
+.desc{margin:3px 0 0;color:var(--soft);font-size:15px;font-style:italic;
+  font-family:"Fraunces",serif;max-width:54ch;}
+
+footer{margin-top:40px;padding-top:24px;border-top:1px solid var(--line);
+  text-align:center;color:var(--soft);font-size:14.5px;line-height:1.8;}
+footer .big{color:var(--ink);font-weight:700;font-size:15px;font-family:"Mulish";}
+footer a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);}
+.foot-mark{font-family:"Fraunces",serif;font-weight:600;font-size:22px;color:var(--ink);margin-bottom:6px;}
+.cta{display:inline-flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:14px;}
+.cta a{background:var(--ink);color:var(--paper);border:none;border-radius:999px;
+  padding:11px 18px;font-weight:700;font-size:14px;text-decoration:none;}
+.cta a.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink);}
+
+@media(prefers-reduced-motion:no-preference){
+  .sheet{animation:rise .5s ease both;}
+  @keyframes rise{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:none;}}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="top-row">
+    <div class="wordmark">Coshary<small>ÁRABE PALESTINA · HALAL</small></div>
+    <div class="langs" id="langs">
+      <button data-lang="es" class="on">ES</button>
+      <button data-lang="en">EN</button>
+      <button data-lang="ca">CA</button>
+    </div>
+  </div>
+  <div class="chips" id="chips"></div>
+</div>
+
+<div class="sheet">
+  <div class="intro-wrap">
+    <div class="intro" data-ui="tagline"></div>
+    <span class="halal" data-ui="halal"></span>
+  </div>
+  <div id="menu"></div>
+
+  <footer>
+    <div class="foot-mark">Coshary</div>
+    <div class="big">Plaça del Sortidor 16 · 08004 Barcelona</div>
+    <div data-ui="hours"></div>
+    <div><span data-ui="phone"></span> <a href="tel:+34933509487">933 509 487</a> · WhatsApp <a href="https://wa.me/34691734097" target="_blank" rel="noopener">691 73 40 97</a></div>
+    <div class="cta">
+      <a href="https://wa.me/34691734097?text=Hola%2C%20quiero%20reservar%20mesa%20en%20Coshary" target="_blank" rel="noopener" data-ui="reservar"></a>
+      <a class="ghost" href="https://maps.app.goo.gl/fKcgFcTQcUeGUPvEA" target="_blank" rel="noopener" data-ui="comollegar"></a>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* ---------- Textos de interfaz ---------- */
+var UI = {
+  tagline: { es:"Comida árabe palestina · 100% halal", en:"Palestinian Arab food · 100% halal", ca:"Menjar àrab palestí · 100% halal" },
+  halal:   { es:"✓ 100% HALAL", en:"✓ 100% HALAL", ca:"✓ 100% HALAL" },
+  hours:   { es:"Todos los días · 12:00–23:00", en:"Every day · 12:00–23:00", ca:"Cada dia · 12:00–23:00" },
+  phone:   { es:"Teléfono:", en:"Phone:", ca:"Telèfon:" },
+  reservar:{ es:"Reservar por WhatsApp", en:"Book via WhatsApp", ca:"Reservar per WhatsApp" },
+  comollegar:{ es:"Cómo llegar", en:"Directions", ca:"Com arribar" }
+};
+
+/* ---------- Carta de respaldo (se usa si Airtable no está conectado) ---------- */
+var FALLBACK_MENU = [
+  { id:"cremas",
+    title:{es:"Cremas y mezze",en:"Dips & mezze",ca:"Cremes i mezze"},
+    note:{es:"Para compartir, con pan",en:"To share, with bread",ca:"Per compartir, amb pa"},
+    items:[
+      { p:"8,00 €", es:["Hummus","Crema de garbanzo, tahini, limón y aceite de oliva."],
+        en:["Hummus","Chickpea purée with tahini, lemon and olive oil."],
+        ca:["Hummus","Crema de cigró, tahini, llimona i oli d'oliva."] },
+      { p:"8,50 €", es:["Mutabal","Crema de berenjena asada con tahini y yogur."],
+        en:["Mutabal","Smoky roasted aubergine with tahini and yoghurt."],
+        ca:["Mutabal","Crema d'albergínia rostida amb tahini i iogurt."] },
+      { p:"8,50 €", es:["Mohamara","Pimiento rojo asado, nueces y melaza de granada."],
+        en:["Muhammara","Roasted red pepper, walnuts and pomegranate molasses."],
+        ca:["Mohamara","Pebrot vermell rostit, nous i melassa de magrana."] },
+      { p:"7,00 €", es:["Labne","Queso cremoso de yogur con aceite de oliva y za'atar."],
+        en:["Labneh","Creamy strained yoghurt cheese with olive oil and za'atar."],
+        ca:["Labne","Formatge cremós de iogurt amb oli d'oliva i za'atar."] },
+      { p:"10,00 €", es:["Fatet hummus","Hummus caliente con garbanzos, pan tostado y yogur."],
+        en:["Fattet hummus","Warm hummus with chickpeas, toasted bread and yoghurt."],
+        ca:["Fatet hummus","Hummus calent amb cigrons, pa torrat i iogurt."] },
+      { p:"8,00 €", es:["Ful","Habas guisadas con ajo, limón y comino."],
+        en:["Ful","Stewed fava beans with garlic, lemon and cumin."],
+        ca:["Ful","Faves guisades amb all, llimona i comí."] }
+    ]},
+  { id:"ensaladas",
+    title:{es:"Ensaladas",en:"Salads",ca:"Amanides"},
+    note:{es:"Frescas, de temporada",en:"Fresh and seasonal",ca:"Fresques, de temporada"},
+    items:[
+      { p:"9,00 €", es:["Tabulé","Perejil, bulgur, tomate, menta y limón."],
+        en:["Tabbouleh","Parsley, bulgur, tomato, mint and lemon."],
+        ca:["Tabulé","Julivert, bulgur, tomàquet, menta i llimona."] },
+      { p:"9,00 €", es:["Fattoush","Ensalada fresca con pan frito y zumaque."],
+        en:["Fattoush","Fresh salad with crisp bread and sumac."],
+        ca:["Fattoush","Amanida fresca amb pa fregit i sumac."] },
+      { p:"9,00 €", es:["Ensalada árabe","Tomate, pepino, cebolla y hierbas frescas."],
+        en:["Arabic salad","Tomato, cucumber, onion and fresh herbs."],
+        ca:["Amanida àrab","Tomàquet, cogombre, ceba i herbes fresques."] },
+      { p:"8,00 €", es:["Ensalada de yogur","Yogur con pepino, ajo y menta."],
+        en:["Yoghurt salad","Yoghurt with cucumber, garlic and mint."],
+        ca:["Amanida de iogurt","Iogurt amb cogombre, all i menta."] },
+      { p:"8,90 €", es:["Babaganush","Berenjena asada, tahini y limón."],
+        en:["Baba ganoush","Roasted aubergine, tahini and lemon."],
+        ca:["Babaganuix","Albergínia rostida, tahini i llimona."] },
+      { p:"9,00 €", es:["Feta","Queso feta con tomate, aceitunas y orégano."],
+        en:["Feta","Feta cheese with tomato, olives and oregano."],
+        ca:["Feta","Formatge feta amb tomàquet, olives i orenga."] }
+    ]},
+  { id:"platos",
+    title:{es:"Platos",en:"Mains",ca:"Plats"},
+    note:{es:"Lo más nuestro",en:"Our heart dishes",ca:"El més nostre"},
+    items:[
+      { p:"11,50 €", es:["Plato de falafel","Falafel casero con hummus, ensalada y pan."],
+        en:["Falafel plate","House falafel with hummus, salad and bread."],
+        ca:["Plat de falàfel","Falàfel casolà amb hummus, amanida i pa."] },
+      { p:"8,90 €", es:["Warak enab","Hojas de parra rellenas de arroz y hierbas."],
+        en:["Warak enab","Vine leaves stuffed with rice and herbs."],
+        ca:["Warak enab","Fulles de parra farcides d'arròs i herbes."] },
+      { p:"14,90 €", es:["Musaka con arroz","Berenjena, tomate y especias, servida con arroz."],
+        en:["Moussaka with rice","Aubergine, tomato and spices, served with rice."],
+        ca:["Musaka amb arròs","Albergínia, tomàquet i espècies, amb arròs."] },
+      { p:"7,50 €", pAlt:"8,50 € mohamara", es:["Arayes de queso","Pan pita relleno y tostado a la plancha. También de mohamara."],
+        en:["Cheese arayes","Pita bread filled and griddled. Also with muhammara."],
+        ca:["Arayes de formatge","Pa de pita farcit i torrat a la planxa. També de mohamara."] },
+      { p:"7,90 €", es:["Sopa de verduras","Sopa de verduras de temporada."],
+        en:["Vegetable soup","Seasonal vegetable soup."],
+        ca:["Sopa de verdures","Sopa de verdures de temporada."] },
+      { p:"5,50 €", es:["Pita de falafel","Bocadillo de pita con falafel, ensalada y salsa."],
+        en:["Falafel pita","Pita wrap with falafel, salad and sauce."],
+        ca:["Pita de falàfel","Entrepà de pita amb falàfel, amanida i salsa."] },
+      { p:"6,50 €", es:["Pita de pollo","Bocadillo de pita con pollo, ensalada y salsa."],
+        en:["Chicken pita","Pita wrap with chicken, salad and sauce."],
+        ca:["Pita de pollastre","Entrepà de pita amb pollastre, amanida i salsa."] },
+      { p:"6,50 €", es:["Pita de carne","Bocadillo de pita con carne, ensalada y salsa."],
+        en:["Meat pita","Pita wrap with meat, salad and sauce."],
+        ca:["Pita de carn","Entrepà de pita amb carn, amanida i salsa."] }
+    ]},
+  { id:"combinados",
+    title:{es:"Combinados",en:"Sharing plates",ca:"Combinats"},
+    note:{es:"Una selección completa",en:"A full selection",ca:"Una selecció completa"},
+    items:[
+      { p:"17,50 €", es:["Combinado vegetariano","Una selección de cremas, ensalada, falafel y pan."],
+        en:["Vegetarian platter","A selection of dips, salad, falafel and bread."],
+        ca:["Combinat vegetarià","Una selecció de cremes, amanida, falàfel i pa."] },
+      { p:"18,50 €", es:["Combinado de pollo","Nuestra selección completa con pollo."],
+        en:["Chicken platter","Our full selection with chicken."],
+        ca:["Combinat de pollastre","La nostra selecció completa amb pollastre."] },
+      { p:"18,50 €", es:["Combinado de carne","Nuestra selección completa con carne."],
+        en:["Meat platter","Our full selection with meat."],
+        ca:["Combinat de carn","La nostra selecció completa amb carn."] }
+    ]},
+  { id:"bebidas",
+    title:{es:"Bebidas",en:"Drinks",ca:"Begudes"},
+    note:{es:"Refrescos, infusiones y cócteles naturales",en:"Soft drinks, teas and natural cocktails",ca:"Refrescos, infusions i còctels naturals"},
+    items:[
+      { p:"", es:["Pregúntanos","Tenemos refrescos, té árabe, infusiones y cócteles naturales. Pregunta a tu camarero/a."],
+        en:["Ask us","We have soft drinks, Arabic tea, infusions and natural cocktails. Ask your waiter."],
+        ca:["Pregunta'ns","Tenim refrescos, te àrab, infusions i còctels naturals. Pregunta al cambrer/a."] }
+    ]}
+];
+
+var MENU = FALLBACK_MENU;
+var lang = "es";
+
+function render(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-ui]").forEach(function(el){
+    var k = el.getAttribute("data-ui"); if(UI[k]) el.textContent = UI[k][lang];
+  });
+  var chips = document.getElementById("chips");
+  chips.innerHTML = "";
+  MENU.forEach(function(sec,i){
+    var b = document.createElement("button");
+    b.textContent = (sec.title && sec.title[lang]) || sec.id;
+    b.className = (i===0?"on":"");
+    b.onclick = function(){
+      var t = document.getElementById("sec-"+sec.id);
+      if(t) t.scrollIntoView({behavior:"smooth",block:"start"});
+    };
+    chips.appendChild(b);
+  });
+  var wrap = document.getElementById("menu");
+  wrap.innerHTML = "";
+  MENU.forEach(function(sec){
+    var s = document.createElement("section");
+    s.id = "sec-"+sec.id;
+    var head = '<div class="sec-head"><h2 class="sec-title">'+((sec.title&&sec.title[lang])||"")+'</h2>'+
+      (sec.note&&sec.note[lang]?'<p class="sec-note">'+sec.note[lang]+'</p>':'')+'</div>';
+    var rows = (sec.items||[]).map(function(it){
+      var d = it[lang] || it.es || ["",""];
+      var priceHtml = it.p ? ('<span class="price">'+it.p+(it.pAlt?' <span class="alt">· '+it.pAlt+'</span>':'')+'</span>') : '';
+      return '<div class="item"><div class="line"><span class="name">'+(d[0]||"")+'</span>'+
+        (it.p?'<span class="dots"></span>':'')+priceHtml+'</div>'+
+        (d[1]?'<p class="desc">'+d[1]+'</p>':'')+'</div>';
+    }).join("");
+    s.innerHTML = head + '<div class="card">'+rows+'</div>';
+    wrap.appendChild(s);
+  });
+  setupSpy();
+}
+
+var spy;
+function setupSpy(){
+  if(spy) spy.disconnect();
+  var map = {};
+  document.querySelectorAll("#chips button").forEach(function(b,i){ map[MENU[i].id]=b; });
+  spy = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var id = e.target.id.replace("sec-","");
+        document.querySelectorAll("#chips button").forEach(function(x){x.classList.remove("on");});
+        if(map[id]){ map[id].classList.add("on"); map[id].scrollIntoView({inline:"center",block:"nearest",behavior:"smooth"}); }
+      }
+    });
+  },{rootMargin:"-45% 0px -50% 0px"});
+  MENU.forEach(function(sec){ var el=document.getElementById("sec-"+sec.id); if(el) spy.observe(el); });
+}
+
+document.getElementById("langs").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  lang = b.getAttribute("data-lang");
+  document.querySelectorAll("#langs button").forEach(function(x){x.classList.toggle("on",x===b);});
+  render();
+});
+
+render();
+
+/* ---------- Si Airtable está conectado, la carta se edita desde ahí ---------- */
+/* /api/carta devuelve el mismo formato que FALLBACK_MENU, leído de tu base de Airtable. */
+fetch('/api/carta', {cache:'no-store'})
+  .then(function(r){ return r.ok ? r.json() : null; })
+  .then(function(data){ if(data && Array.isArray(data) && data.length){ MENU = data; render(); } })
+  .catch(function(){ /* sin Airtable: se queda la carta de respaldo */ });
+</script>
+</body>
+</html>
