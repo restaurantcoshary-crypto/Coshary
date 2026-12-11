@@ -5,10 +5,12 @@
 
 // Nombres de columna en la tabla de Airtable (cámbialos aquí si los pones distinto).
 var COL = {
-  nombre: { es: 'Nombre ES', en: 'Nombre EN', ca: 'Nombre CA' },
-  desc:   { es: 'Desc ES',   en: 'Desc EN',   ca: 'Desc CA' },
+  // La tabla "Carta" de Menu Coshary tiene un solo campo de nombre (Plato),
+  // y descripciones por idioma. Mismo nombre en los 3 idiomas (platos árabes).
+  nombre: { es: 'Plato', en: 'Plato', ca: 'Plato' },
+  desc:   { es: 'Descripcion_ES', en: 'Descripcion_EN', ca: 'Descripcion_CA' },
   precio: 'Precio',
-  precioAlt: 'Precio alt',
+  precioAlt: null,
   categoria: 'Categoria',
   orden: 'Orden',
   activo: 'Activo'
