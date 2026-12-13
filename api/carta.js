@@ -56,7 +56,7 @@ module.exports = async function handler(req, res) {
         var errBody = '';
         try { errBody = await r.text(); } catch (e2) {}
         console.error('[carta] Airtable ' + r.status + ' tabla="' + table + '": ' + errBody);
-        if (isDebug) { res.status(200).json({ debug: true, hasToken: true, hasBaseId: true, table: table, status: r.status, airtable: errBody.slice(0, 300) }); return; }
+        if (isDebug) { res.status(200).json({ debug: true, hasToken: true, hasBaseId: true, baseId: baseId, tokenPrefix: String(token).slice(0, 4), tokenLen: String(token).length, table: table, status: r.status, airtable: errBody.slice(0, 300) }); return; }
         res.status(200).json([]); return; // ante cualquier fallo, respaldo
       }
       var data = await r.json();
