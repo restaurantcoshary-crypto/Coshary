@@ -37,13 +37,8 @@ module.exports = async function handler(req, res) {
   var token = process.env.AIRTABLE_TOKEN;
   var baseId = process.env.AIRTABLE_BASE_ID;
   var table = process.env.AIRTABLE_TABLE || 'Carta';
-  // Diagnóstico seguro (?debug=1): nunca revela el token, solo si existe.
-  var isDebug = /[?&]debug=1(&|$)/.test(req.url || '');
-  // Sin configurar → vacío: la web usa su carta de respaldo.
-  if (!token || !baseId) {
-    if (isDebug) { res.status(200).json({ debug: true, hasToken: !!token, hasBaseId: !!baseId, table: table }); return; }
-    res.status(200).json([]); return;
-  }
+  // Sin configurar → vacío: la web usa su carta de respaldo (FALLBACK_MENU en carta.html).
+  if (!token || !baseId) { res.status(200).json([]); return; }
 
   try {
     var url = 'https://api.airtable.com/v0/' + baseId + '/' + encodeURIComponent(table) + '?pageSize=100';
@@ -56,7 +51,6 @@ module.exports = async function handler(req, res) {
         var errBody = '';
         try { errBody = await r.text(); } catch (e2) {}
         console.error('[carta] Airtable ' + r.status + ' tabla="' + table + '": ' + errBody);
-        if (isDebug) { res.status(200).json({ debug: true, hasToken: true, hasBaseId: true, baseId: baseId, tokenPrefix: String(token).slice(0, 4), tokenLen: String(token).length, table: table, status: r.status, airtable: errBody.slice(0, 300) }); return; }
         res.status(200).json([]); return; // ante cualquier fallo, respaldo
       }
       var data = await r.json();
